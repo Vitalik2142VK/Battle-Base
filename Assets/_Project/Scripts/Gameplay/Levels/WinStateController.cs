@@ -7,14 +7,19 @@ namespace BattleBase.Gameplay.Levels
 {
     public class WinStateController : IWinStateController, IDisposable
     {
-        private List<Actor> _bases;
+        private readonly List<Actor> _bases;
+
+        private bool _isWin = false;
+
+        public event Action StateSetted;
 
         public WinStateController()
         {
             _bases = new List<Actor>();
+            _isWin = false;
         }
 
-        public event Action<bool> Winned;
+        public bool IsWinned => _isWin;
 
         public void AddBase(Actor actor)
         {
@@ -36,12 +41,12 @@ namespace BattleBase.Gameplay.Levels
 
         private void OnDestroyBase(Actor destroyedBase)
         {
-            bool isWin = destroyedBase.TeamType != TeamType.Player;
+            _isWin = destroyedBase.TeamType != TeamType.Player;
             destroyedBase.Disable();
 
             Dispose();
 
-            Winned?.Invoke(isWin);
+            StateSetted?.Invoke();
         }
     }
 }

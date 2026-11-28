@@ -1,4 +1,5 @@
 using BattleBase.Core;
+using BattleBase.Gameplay.Levels;
 using BattleBase.Utils;
 using System.Collections;
 using UnityEngine;
@@ -12,13 +13,22 @@ namespace BattleBase.Gameplay.AI
         [SerializeField][Range(2f, 20f)] private float _timeBeforeStart = 2f;
 
         private IBrain _brain;
+        private IWinStateController _winStateController;
         private WaitForSeconds _sleepTime;
         private float _timeTick;
+        private bool _isEnabledAi;
 
         private void Awake()
         {
             _timeTick = _defaultTimeTick;
             _sleepTime = new WaitForSeconds(_defaultTimeTick);
+            _isEnabledAi = true;
+        }
+
+        private void OnEnable()
+        {
+            if (_winStateController != null)
+                _winStateController.StateSetted += OnDisableAi;
         }
 
         private void Start()
@@ -26,10 +36,17 @@ namespace BattleBase.Gameplay.AI
             StartCoroutine(ActionAi());
         }
 
+        private void OnDisable()
+        {
+            if (_winStateController != null)
+                _winStateController.StateSetted -= OnDisableAi;
+        }
+
         [Inject]
-        public void Construct(IBrain brain)
+        public void Construct(IBrain brain, IWinStateController winState)
         {
             _brain = brain ?? throw new System.ArgumentNullException(nameof(brain));
+            _winStateController = winState ?? throw new System.ArgumentNullException(nameof(winState));
         }
 
         private IEnumerator ActionAi()
@@ -38,7 +55,7 @@ namespace BattleBase.Gameplay.AI
 
             _brain.Init();
 
-            while (gameObject.activeSelf)
+            while (gameObject.activeSelf && _isEnabledAi)
             {
 #if UNITY_EDITOR
                 if (DebugSettingGameScene.IsAiDisbale) //todo remove on release
@@ -75,5 +92,8 @@ namespace BattleBase.Gameplay.AI
                 yield return _sleepTime;
             }
         }
+
+        private void OnDisableAi() => 
+            _isEnabledAi = false;
     }
 }

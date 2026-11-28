@@ -63,22 +63,22 @@ namespace BattleBase.Gameplay.Levels
 
         private void OnEnable()
         {
-            _winStateController.Winned += OnFinishLevel;
+            _winStateController.StateSetted += OnFinishLevel;
             _winPopUp.RewardIncreased += OnRewardIncreased;
         }
 
         private void OnDisable()
         {
-            _winStateController.Winned -= OnFinishLevel;
+            _winStateController.StateSetted -= OnFinishLevel;
             _winPopUp.RewardIncreased -= OnRewardIncreased;
         }
 
-        private void OnFinishLevel(bool hasPlayerWon)
+        private void OnFinishLevel()
         {
             foreach (CommandBase command in _finishCommands)
                 command.Execute();
 
-            if (hasPlayerWon)
+            if (_winStateController.IsWinned)
             {
                 int territoryIndex = _territoriesModel.SelectedTerritoryIndex;
                 bool isFirstWin = _territoriesModel.TryMarkTerritoryConquered(territoryIndex);
