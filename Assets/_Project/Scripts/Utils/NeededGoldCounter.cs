@@ -1,4 +1,5 @@
-﻿using BattleBase.ShopSystem;
+﻿using BattleBase.Core.Formatting.CompactNumber;
+using BattleBase.ShopSystem;
 using UnityEngine;
 
 namespace BattleBase.Utils
@@ -21,12 +22,12 @@ namespace BattleBase.Utils
             foreach (var info in _config.Infos)
                 goldCount += CalculateUpgradeActor(info.PanelInfo);
 
-            Debug.Log($"Number gold for full upgrade = '{goldCount}'");
+            Debug.Log($"Number gold for full upgrade = '{CompactNumberFormatter.Format(goldCount)}'");
         }
 
-        private int CalculateUpgradeActor(IUpgradeStatsInfo statsInfo)
+        private long CalculateUpgradeActor(IUpgradeStatsInfo statsInfo)
         {
-            int result = 0;
+            long result = 0;
 
             result += CalculateUpgradeInfo(statsInfo.HealthInfo);
             result += CalculateUpgradeInfo(statsInfo.DamageInfo);
@@ -35,9 +36,9 @@ namespace BattleBase.Utils
             return result;
         }
 
-        private int CalculateUpgradeInfo(IUpgradeInfo upgradeInfo)
+        private long CalculateUpgradeInfo(IUpgradeInfo upgradeInfo)
         {
-            int result = 0;
+            long result = 0;
 
             foreach (var price in upgradeInfo.Levels)
                 result += price;
