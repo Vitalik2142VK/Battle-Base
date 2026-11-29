@@ -1,5 +1,6 @@
 using BattleBase.Gameplay.Actors;
 using BattleBase.Gameplay.AI;
+using BattleBase.Gameplay.Levels;
 using BattleBase.Localization;
 using BattleBase.Utils.Constants;
 using System.Collections.Generic;
@@ -13,6 +14,7 @@ namespace BattleBase.Gameplay.Map
     public class TerritoryConfig : ScriptableObject, ITerritoryInfo
     {
         [SerializeField] private LanguageTextsSet _territoryName;
+        [SerializeField] private EnvironmentConfig _environmentConfig;
         [SerializeField][Min(0)] private int _creditsForFirstVictory;
         [SerializeField] private BrainConfig _brainConfig;
         [SerializeField][Range(0, 1f)] private float _upgradeActrosCoefficient;
@@ -26,6 +28,8 @@ namespace BattleBase.Gameplay.Map
         public ILanguageTextsSet TerritoryName => _territoryName;
 
         public IBrainConfig BrainConfig => _brainConfig;
+
+        public IEnvironmentConfig EnvironmentConfig => _environmentConfig;
 
         public float UpgradeActrosCoefficient => _upgradeActrosCoefficient;
 

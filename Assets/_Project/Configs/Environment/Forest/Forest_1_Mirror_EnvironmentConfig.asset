@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f26f51b05179a64d935cb59249eb1f7, type: 3}
+  m_Name: Forest_1_Mirror_EnvironmentConfig
+  m_EditorClassIdentifier: 
+  _envirementPrefab: {fileID: 7559943757815901095, guid: 0a584d1fae2b8f04d93bc446507bbfcb,
+    type: 3}
+  _colorLight: {r: 1, g: 0.95686275, b: 0.8392157, a: 1}
+  _intensityLight: 0.8

@@ -24,14 +24,14 @@ namespace BattleBase.Gameplay.AI
         private int _currentIndexTactic;
 
         public Brain(
-            ISelectedTerritory selectedTerritory, 
+            ISelectedTerritory selectedTerritory,
             ITacticsFactory tacticsFactory,
 #if UNITY_EDITOR // remove
-             IMaterialRegistry materialRegistry,
+            IMaterialRegistry materialRegistry,
 #endif
             IScoreModifiersFactory modifiersFactory)
         {
-            if (selectedTerritory == null) 
+            if (selectedTerritory == null)
                 throw new ArgumentNullException(nameof(selectedTerritory));
 
             _confing = selectedTerritory.SelectedTerritoryInfo.BrainConfig;

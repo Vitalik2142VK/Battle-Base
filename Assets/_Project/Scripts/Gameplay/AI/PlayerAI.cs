@@ -18,6 +18,13 @@ namespace BattleBase.Gameplay.AI
         private float _timeTick;
         private bool _isEnabledAi;
 
+        [Inject]
+        public void Construct(IBrain brain, IWinStateController winState)
+        {
+            _brain = brain ?? throw new System.ArgumentNullException(nameof(brain));
+            _winStateController = winState ?? throw new System.ArgumentNullException(nameof(winState));
+        }
+
         private void Awake()
         {
             _timeTick = _defaultTimeTick;
@@ -40,13 +47,6 @@ namespace BattleBase.Gameplay.AI
         {
             if (_winStateController != null)
                 _winStateController.StateSetted -= OnDisableAi;
-        }
-
-        [Inject]
-        public void Construct(IBrain brain, IWinStateController winState)
-        {
-            _brain = brain ?? throw new System.ArgumentNullException(nameof(brain));
-            _winStateController = winState ?? throw new System.ArgumentNullException(nameof(winState));
         }
 
         private IEnumerator ActionAi()

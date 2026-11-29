@@ -1,5 +1,6 @@
 using BattleBase.Gameplay.Actors;
 using BattleBase.Gameplay.AI;
+using BattleBase.Gameplay.Levels;
 using BattleBase.Localization;
 using System.Collections.Generic;
 
@@ -14,6 +15,8 @@ namespace BattleBase.Gameplay.Map
         public ILanguageTextsSet TerritoryName { get; }
 
         public IBrainConfig BrainConfig { get; }
+
+        public IEnvironmentConfig EnvironmentConfig { get; }
 
         public float UpgradeActrosCoefficient { get; }
 
