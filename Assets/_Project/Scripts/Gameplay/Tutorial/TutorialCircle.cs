@@ -5,90 +5,118 @@ using UnityEngine.UI;
 
 namespace BattleBase.Gameplay.TutorialSpace
 {
-    [RequireComponent(typeof(Mask))]
+    [RequireComponent(typeof(Image))]
     public class TutorialCircle : MonoBehaviour, IPointerClickHandler
     {
-        [SerializeField] private RectTransform _rectTransform;
-        [SerializeField] private RectTransform _backgroundChild;
-        [SerializeField] private TutorialPanelClickHandler _panelClickHandler;
+        private const string HoleCenterPropertyName = "_HoleCenter";
+        private const string HoleRadiusPropertyName = "_HoleRadius";
+        private const string PanelMissingMessage = "Image is missing on the tutorial circle.";
+        private const string MainCameraMissingMessage = "Main camera is missing.";
+        private const string CanvasMissingMessage = "Canvas is missing in parents.";
+        private const string CutoutMaterialMissingMessage = "Panel material must use the BattleBase/UI/TutorialCutout shader.";
 
-        private Canvas _parentCanvas;
-        private RectTransform _canvasRectTransform;
-        private Vector2 _initialSize;
-        private Camera _camera;
+        private static readonly int HoleCenterPropertyId = Shader.PropertyToID(HoleCenterPropertyName);
+        private static readonly int HoleRadiusPropertyId = Shader.PropertyToID(HoleRadiusPropertyName);
+
+        [SerializeField] private float _baseRadius = 100f;
+
+        private Image _panel;
+        private Material _materialInstance;
+        private Canvas _rootCanvas;
+        private Camera _gameplayCamera;
+        private Vector2 _holeCenter;
+        private float _holeRadius;
 
         public event Action AnyClicked;
         public event Action CircleClicked;
         public event Action PanelClicked;
 
-        private void Awake()
+        private void OnDestroy()
         {
-            if (_rectTransform == null)
-                _rectTransform = GetComponent<RectTransform>();
-
-            if (_backgroundChild == null)
-                _backgroundChild = transform.GetChild(0).GetComponent<RectTransform>();
-
-            if (_panelClickHandler == null)
-                _panelClickHandler = GetComponentInChildren<TutorialPanelClickHandler>();
+            if (_materialInstance != null)
+                Destroy(_materialInstance);
         }
-
-        private void OnEnable() =>
-            _panelClickHandler.Clicked += OnPanelClicked;
-
-        private void OnDisable() =>
-            _panelClickHandler.Clicked -= OnPanelClicked;
 
         public void Initialize()
         {
-            _camera = Camera.main;
-            _parentCanvas = GetComponentInParent<Canvas>();
-            _canvasRectTransform = _parentCanvas.GetComponent<RectTransform>();
-            _initialSize = _rectTransform.sizeDelta;
+            Image panel = GetComponent<Image>();
+            _panel = panel != null ? panel : throw new InvalidOperationException(PanelMissingMessage);
+
+            Camera mainCamera = Camera.main;
+            _gameplayCamera = mainCamera != null ? mainCamera : throw new InvalidOperationException(MainCameraMissingMessage);
+
+            Canvas parentCanvas = GetComponentInParent<Canvas>(true);
+            _rootCanvas = parentCanvas != null ? parentCanvas.rootCanvas : throw new InvalidOperationException(CanvasMissingMessage);
+
+            Material sourceMaterial = _panel.material;
+
+            if (sourceMaterial.HasProperty(HoleRadiusPropertyId) == false)
+                throw new InvalidOperationException(CutoutMaterialMissingMessage);
+
+            _materialInstance = new Material(sourceMaterial);
+            _panel.material = _materialInstance;
+
             Hide();
         }
 
         public void Show(float sizeMultiplier, Vector3 worldPosition)
         {
-            SetPosition(worldPosition);
-            SetSize(sizeMultiplier);
+            Vector3 screenPoint = _gameplayCamera.WorldToScreenPoint(worldPosition);
 
-            gameObject.SetActive(true);
-            _panelClickHandler.SetActive(true);
-        }
-
-        public void Hide()
-        {
-            gameObject.SetActive(false);
-            _panelClickHandler.SetActive(false);
-        }
-
-        private void SetPosition(Vector3 worldPosition)
-        {
-            Vector2 screenPoint = _camera.WorldToScreenPoint(worldPosition);
-
-            RectTransformUtility.ScreenPointToLocalPointInRectangle(
-                _canvasRectTransform,
+            bool hasLocalPoint = RectTransformUtility.ScreenPointToLocalPointInRectangle(
+                _panel.rectTransform,
                 screenPoint,
-                null,
+                GetCanvasCamera(),
                 out Vector2 localPoint);
 
-            _rectTransform.anchoredPosition = localPoint;
+            if (hasLocalPoint == false)
+            {
+                Hide();
+
+                return;
+            }
+
+            _holeCenter = localPoint;
+            _holeRadius = _baseRadius * sizeMultiplier;
+
+            _materialInstance.SetVector(HoleCenterPropertyId, _holeCenter);
+            _materialInstance.SetFloat(HoleRadiusPropertyId, _holeRadius);
+
+            _panel.enabled = true;
         }
 
-        private void SetSize(float sizeMultiplier) =>
-            _rectTransform.sizeDelta = _initialSize * sizeMultiplier;
+        public void Hide() =>
+            _panel.enabled = false;
+
+        public bool IsPointerInsideHole(Vector2 screenPosition)
+        {
+            bool hasLocalPoint = RectTransformUtility.ScreenPointToLocalPointInRectangle(
+                _panel.rectTransform,
+                screenPosition,
+                GetCanvasCamera(),
+                out Vector2 localPoint);
+
+            if (hasLocalPoint == false)
+                return false;
+
+            return (localPoint - _holeCenter).sqrMagnitude <= _holeRadius * _holeRadius;
+        }
 
         public void OnPointerClick(PointerEventData eventData)
         {
-            CircleClicked?.Invoke();
+            bool isInsideHole = IsPointerInsideHole(eventData.position);
+
+            if (isInsideHole)
+                CircleClicked?.Invoke();
+            else
+                PanelClicked?.Invoke();
+
             AnyClicked?.Invoke();
         }
 
-        private void OnPanelClicked()
-        {
-            PanelClicked?.Invoke();
-            AnyClicked?.Invoke();
-        }
+        private Camera GetCanvasCamera() =>
+            _rootCanvas.renderMode == RenderMode.ScreenSpaceOverlay
+                ? null
+                : _gameplayCamera;
     }
 }
