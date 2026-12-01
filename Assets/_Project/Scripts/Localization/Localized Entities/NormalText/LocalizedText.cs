@@ -11,6 +11,10 @@ namespace BattleBase.Localization
 
         private TMP_Text _text;
 
+        public bool IsShown => gameObject.activeSelf;
+
+        public ILanguageTextsSet Texts => _texts;
+
         private void Awake()
         {
             if (TryGetComponent(out _text) == false)
@@ -28,8 +32,25 @@ namespace BattleBase.Localization
 
         public void SetTexts(ILanguageTextsSet texts)
         {
+            if (texts == null)
+                throw new ArgumentNullException(nameof(texts));
+
             _texts = new(texts);
             UpdateInfo();
+        }
+
+        public void Show() =>
+            gameObject.SetActive(true);
+
+        public void Hide() =>
+            gameObject.SetActive(false);
+
+        public void ClearText()
+        {
+            if (_text == null)
+                Awake();
+
+            _text.text = string.Empty;
         }
 
         private void UpdateInfo()

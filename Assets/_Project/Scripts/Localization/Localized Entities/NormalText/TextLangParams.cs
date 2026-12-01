@@ -13,6 +13,11 @@ namespace BattleBase.Localization
             _text = other.Text;
         }
 
+        public TextLangParams()
+        {
+            _text = string.Empty;
+        }
+
         public string Text => _text;
     }
 }

@@ -1,21 +1,35 @@
 using System.Collections.Generic;
-using System.Linq;
 using UnityEngine;
 
 namespace BattleBase.Gameplay.TutorialSpace
 {
     public class Tutorial : MonoBehaviour
     {
-        [SerializeField] private TutorialCircle _circle;
-        [SerializeField] private List<TutorialItem> _items;
+        [SerializeField] private TutorialHole _hole;
+        [SerializeField] private List<TutorialStep> _steps;
+
+        private SequentialStepRunner _runner;
+        private bool _isCompleted;
 
         private void Awake()
         {
-            foreach (TutorialItem item in _items)
-                item.Hide();
+            _hole.Initialize();
 
-            _circle.Initialize();
-            ActivateNextItem();
+            _runner = new(null, _steps);
+            _runner.StepCompleted += OnStepCompleted;
+            _runner.Completed += OnAllStepsCompleted;
+            _runner.Start();
+        }
+
+        private void OnDestroy()
+        {
+            if (_runner == null)
+                return;
+
+            _runner.Completed -= OnAllStepsCompleted;
+            _runner.StepCompleted -= OnStepCompleted;
+            _runner.Stop();
+            _runner = null;
         }
 
         public void Show() =>
@@ -26,35 +40,44 @@ namespace BattleBase.Gameplay.TutorialSpace
 
         public void Complete()
         {
-            List<TutorialItem> items = new (_items);
+            if (_isCompleted)
+                return;
 
-            foreach (TutorialItem item in items)
-                item.Deactivate();
+            _isCompleted = true;
 
-            _items.Clear();
+            if (_runner != null)
+            {
+                _runner.Completed -= OnAllStepsCompleted;
+                _runner.StepCompleted -= OnStepCompleted;
+                _runner.Stop();
+                _runner = null;
+            }
+
+            DestroyRemainingSteps();
             Destroy(gameObject);
         }
 
-        private void ActivateNextItem()
+        private void OnStepCompleted(TutorialStep step)
         {
-            if (_items.Count == 0)
-            {
-                Complete();
-
-                return;
-            }
-
-            TutorialItem item = _items.First();
-            item.Activate();
-            item.Deactivated += OnItemDeactivated;
+            if (step != null)
+                Destroy(step.gameObject);
         }
 
-        private void OnItemDeactivated(TutorialItem item)
+        private void OnAllStepsCompleted() =>
+            Complete();
+
+        private void DestroyRemainingSteps()
         {
-            item.Deactivated -= OnItemDeactivated;
-            _items.Remove(item);
-            Destroy(item.gameObject);
-            ActivateNextItem();
+            if (_steps == null)
+                return;
+
+            for (int i = 0; i < _steps.Count; i++)
+            {
+                TutorialStep step = _steps[i];
+
+                if (step != null)
+                    Destroy(step.gameObject);
+            }
         }
     }
 }

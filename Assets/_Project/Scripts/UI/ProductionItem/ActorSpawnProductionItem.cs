@@ -99,6 +99,9 @@ namespace BattleBase.UI
             }
         }
 
+        public void SimulateClick() =>
+            OnItemButton();
+
         private void SetProgress01() => 
             _fill.fillAmount = _spawnData.ConstructionProgress;
 
