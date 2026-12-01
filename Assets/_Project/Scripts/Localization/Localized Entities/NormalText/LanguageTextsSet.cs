@@ -22,6 +22,13 @@ namespace BattleBase.Localization
             _tr = new(languageTextsSet.Tr);
         }
 
+        public LanguageTextsSet()
+        {
+            _ru = new();
+            _en = new();
+            _tr = new();
+        }
+
         public ITextLangParams Ru => _ru;
 
         public ITextLangParams En => _en;

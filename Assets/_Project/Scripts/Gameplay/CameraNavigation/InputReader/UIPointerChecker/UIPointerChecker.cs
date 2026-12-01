@@ -1,3 +1,4 @@
+
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -15,12 +16,10 @@ namespace BattleBase.Gameplay.CameraNavigation.InputReader
 
         public bool IsPointerOverUI(Vector2 screenPosition)
         {
-            int currentFrame = Time.frameCount;
-
-            if (currentFrame == _lastFrame && screenPosition == _lastPosition)
+            if (Time.frameCount == _lastFrame && screenPosition == _lastPosition)
                 return _lastResult;
 
-            _lastFrame = currentFrame;
+            _lastFrame = Time.frameCount;
             _lastPosition = screenPosition;
             _lastResult = RaycastUI(screenPosition);
 
@@ -32,9 +31,9 @@ namespace BattleBase.Gameplay.CameraNavigation.InputReader
             if (EventSystem.current == null)
                 return false;
 
-            PointerEventData eventData = new(EventSystem.current) 
-            { 
-                position = screenPosition 
+            PointerEventData eventData = new(EventSystem.current)
+            {
+                position = screenPosition
             };
 
             _raycastResults.Clear();
@@ -47,6 +46,17 @@ namespace BattleBase.Gameplay.CameraNavigation.InputReader
 
                 if (raycaster.enabled == false || raycaster.gameObject.activeInHierarchy == false)
                     continue;
+
+                UIPointerPassThroughMarker passThrough =
+                    result.gameObject.GetComponentInParent<UIPointerPassThroughMarker>();
+
+                if (passThrough != null)
+                {
+                    if (passThrough.AllowsPointer(screenPosition))
+                        continue;
+
+                    return true;
+                }
 
                 if (result.gameObject.GetComponentInParent<UIPointerBlockerMarker>() != null)
                     return true;
