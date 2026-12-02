@@ -18,7 +18,7 @@ namespace BattleBase.DI
         [SerializeField] private CameraRig _cameraRig;
         [SerializeField] private CameraArea _cameraArea;
         [SerializeField] private TerritorySelectPopUp _territorySelectPopUpPrefab;
-        [SerializeField] private CommandLoadGameScene _commandLoadGameScene;
+        [SerializeField] private CommandLoadGameDependsLevelIndex _commandLoadGameScene;
         [SerializeField] private CommandRebuildLayout _commandRebuildLayout;
         [SerializeField] private CommandShowPopUps _commandShowItemInfoPopUp;
         [SerializeField] private MouseInputConfig _mouseMapCameraConfig;

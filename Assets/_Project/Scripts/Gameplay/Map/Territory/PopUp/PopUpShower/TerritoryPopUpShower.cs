@@ -29,24 +29,24 @@ namespace BattleBase.Gameplay.Map
 
         private void OnTerritorySelected(Territory territory)
         {
-            if(territory == null)
+            if (territory == null)
                 throw new ArgumentNullException(nameof(territory));
 
-            if (_pool.TryGive(out TerritorySelectPopUp popUp))
-            {
-                int index = territory.Index;
+            if (_pool.TryGive(out TerritorySelectPopUp popUp) == false)
+                throw new InvalidOperationException($"Failed to retrieve {nameof(popUp)}");
 
-                _territoriesModel.SetSelectedTerritoryIndex(index);
+            int index = territory.Index;
 
-                TerritoryOwnerType owner = territory.Owner;
-                bool conquered = owner == TerritoryOwnerType.Player;
+            _territoriesModel.SetSelectedTerritoryIndex(index);
 
-                _currentPopUp = popUp;
-                _currentPopUp.SetTarget(territory.Target);
-                _currentPopUp.SetInfo(_territoriesModel.GetTerritoryInfo(index), conquered);
-                _currentPopUp.SetOwner(owner);
-                _currentPopUp.Show();
-            }
+            TerritoryOwnerType owner = territory.Owner;
+            bool conquered = owner == TerritoryOwnerType.Player;
+
+            _currentPopUp = popUp;
+            _currentPopUp.SetTarget(territory.Target);
+            _currentPopUp.SetInfo(_territoriesModel.GetTerritoryInfo(index), conquered);
+            _currentPopUp.SetOwner(owner);
+            _currentPopUp.Show();
         }
 
         private void OnTerritoryUnselected(Territory territory)

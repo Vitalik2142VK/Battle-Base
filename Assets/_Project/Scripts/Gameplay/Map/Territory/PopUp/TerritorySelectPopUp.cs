@@ -38,12 +38,9 @@ namespace BattleBase.Gameplay.Map
 
         [Inject]
         public void Construct(
-            CommandLoadGameScene commandLoadGameScene,
+            CommandLoadGameDependsLevelIndex commandLoadGameScene,
             CommandRebuildLayout commandRebuildLayout)
         {
-            if (commandLoadGameScene == null)
-                throw new ArgumentNullException(nameof(commandLoadGameScene));
-
             if (commandRebuildLayout == null)
                 throw new ArgumentNullException(nameof(commandRebuildLayout));
 
@@ -70,34 +67,10 @@ namespace BattleBase.Gameplay.Map
         public void SetInfo(ITerritoryInfo info, bool conquered)
         {
             _territoryName.SetTexts(info.TerritoryName);
-            IActorConfig[] actorsToOpen = info.ActorsToOpen;
-
             _rewardText.SetActive(conquered == false);
             _conquiredRewardText.SetActive(conquered);
 
-            if (actorsToOpen.Length == 0)
-            {
-                _territorySelectRewardContent.SetActive(false);
-
-                return;
-            }
-
-            _territorySelectRewardContent.SetActive(true);
-
-            for (int i = 0; i < _rewardItems.Length; i++)
-            {
-                TerritorySelectRewardItem rewardItem = _rewardItems[i];
-
-                if (i < actorsToOpen.Length)
-                {
-                    rewardItem.SetInfo(actorsToOpen[i].Data);
-                    rewardItem.Show();
-                }
-                else
-                {
-                    rewardItem.Hide();
-                }
-            }
+            SetActorsToOpen(info.ActorsToOpen);
         }
 
         public void SetOwner(TerritoryOwnerType owner)
@@ -135,5 +108,31 @@ namespace BattleBase.Gameplay.Map
 
         public void Deactivate() =>
             Deactivated?.Invoke(this);
+
+        private void SetActorsToOpen(IActorConfig[] actorsToOpen)
+        {
+            if (actorsToOpen.Length == 0)
+            {
+                _territorySelectRewardContent.SetActive(false);
+                return;
+            }
+
+            _territorySelectRewardContent.SetActive(true);
+
+            for (int i = 0; i < _rewardItems.Length; i++)
+            {
+                TerritorySelectRewardItem rewardItem = _rewardItems[i];
+
+                if (i < actorsToOpen.Length)
+                {
+                    rewardItem.SetInfo(actorsToOpen[i].Data);
+                    rewardItem.Show();
+                }
+                else
+                {
+                    rewardItem.Hide();
+                }
+            }
+        }
     }
 }
