@@ -35,7 +35,7 @@ namespace EnvironmentPainterTool
                 "Stroke Spacing",
                 _spacing,
                 0.1f,
-                10f);
+                30f);
         }
     }
 }

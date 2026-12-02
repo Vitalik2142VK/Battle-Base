@@ -1,4 +1,3 @@
-using System;
 using BattleBase.Commands;
 using BattleBase.Core;
 using BattleBase.Gameplay.Actors.Building;
@@ -9,7 +8,6 @@ using BattleBase.Gameplay.Actors.Visual.Select;
 using BattleBase.Gameplay.CameraNavigation;
 using BattleBase.Gameplay.CameraNavigation.InputReader;
 using BattleBase.Gameplay.MiniMap;
-using BattleBase.Gameplay.TutorialSpace;
 using BattleBase.UI;
 using BattleBase.UI.PopUps;
 using BattleBase.Utils;
@@ -36,7 +34,6 @@ namespace BattleBase.DI
         [SerializeField] private CommandBase _commandShowItemInfoPopUp;
         [SerializeField] private PowerConfig _powerConfig;
         [SerializeField] private MaterialConfig _materialConfig;
-        [SerializeField] private Tutorial _tutorial;
 
         private IContainerBuilder _builder;
 
@@ -50,7 +47,6 @@ namespace BattleBase.DI
             RegisterCameraInputReader();
             RegisterBuildingSiteSelector();
             RegisterResources();
-            RegisterTutorial();
         }
 
         private void RegisterBuildingSiteSelector()
@@ -137,11 +133,6 @@ namespace BattleBase.DI
             _builder.Register<MaterialRegistry>(Lifetime.Singleton)
                 .As<IAdvancedMaterialRegistry>()
                 .As<IMaterialRegistry>();
-        }
-
-        private void RegisterTutorial()
-        {
-            _builder.RegisterComponent(_tutorial);
         }
     }
 }
