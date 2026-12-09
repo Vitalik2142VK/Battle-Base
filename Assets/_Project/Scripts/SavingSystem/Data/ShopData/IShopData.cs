@@ -4,7 +4,7 @@ namespace BattleBase.SaveService
 {
     public interface IShopData : IChangeTrackable<IShopData>
     {
-        public int Credits { get; }
+        public long Credits { get; }
 
         public IReadOnlyList<IUnitUpgradeData> UnitsUpgrades { get; }
     }

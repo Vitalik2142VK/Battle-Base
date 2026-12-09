@@ -23,9 +23,9 @@ namespace BattleBase.UI.PopUps
         private IAdvertisingService _advertisingService;
         private Coroutine _animationCoroutine;
         private Tween _creditsTween;
-        private int _value;
+        private long _value;
 
-        public event Action<int> RewardIncreased;
+        public event Action<long> RewardIncreased;
 
         [Inject]
         public void Construct(IAdvertisingService advertisingService) =>
@@ -54,7 +54,7 @@ namespace BattleBase.UI.PopUps
             _creditsTween = null;
         }
 
-        public void ShowCredits(int basic, int additional)
+        public void ShowCredits(long basic, long additional)
         {
             _value = basic + additional;
             _credits.text = basic.ToString();
@@ -83,20 +83,33 @@ namespace BattleBase.UI.PopUps
             }
         }
 
-        private IEnumerator AnimateCredits(int basic, int additional)
+        private IEnumerator AnimateCredits(long basic, long additional)
         {
             yield return new WaitForSecondsRealtime(_delayBeforeAdditional);
 
-            int target = basic + additional;
+            long target = basic + additional;
+            long current = basic;
 
-            _creditsTween = DOVirtual.Int(basic, target, _animationDuration, value =>
-            {
-                if (_credits != null)
-                    _credits.text = value.ToString();
-            }).SetEase(Ease.OutQuad);
+            _creditsTween = DOTween.To(
+                    () => current,
+                    x => current = x,
+                    target,
+                    _animationDuration)
+                .OnUpdate(() =>
+                {
+                    if (_credits != null)
+                        _credits.text = current.ToString();
+                })
+                .SetEase(Ease.OutQuad);
 
             yield return _creditsTween.WaitForCompletion();
+
             _creditsTween = null;
+
+            _value = target;
+
+            if (_credits != null)
+                _credits.text = _value.ToString();
 
             yield return new WaitForSecondsRealtime(_delayBeforeDoublingButton);
 
@@ -127,13 +140,27 @@ namespace BattleBase.UI.PopUps
         {
             if (id == AdvertisingRewardNames.RewardDoubling)
             {
-                RewardIncreased?.Invoke(_value);
+                long startValue = _value;
+                long targetValue = _value * 2;
 
-                _creditsTween = DOVirtual.Int(_value, _value * 2, _animationDuration, value =>
-                {
-                    if (_credits != null)
-                        _credits.text = value.ToString();
-                }).SetEase(Ease.OutQuad);
+                _creditsTween?.Kill();
+
+                _creditsTween = DOTween.To(
+                        () => startValue,
+                        x => startValue = x,
+                        targetValue,
+                        _animationDuration)
+                    .OnUpdate(() =>
+                    {
+                        if (_credits != null)
+                            _credits.text = startValue.ToString();
+                    })
+                    .OnComplete(() =>
+                    {
+                        _value = targetValue;
+                        RewardIncreased?.Invoke(_value);
+                    })
+                    .SetEase(Ease.OutQuad);
             }
         }
 

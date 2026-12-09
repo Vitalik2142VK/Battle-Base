@@ -11,7 +11,7 @@ namespace BattleBase.PurchaseService
         [SerializeField] private string _id;
         [SerializeField] private PurchaseType _type = PurchaseType.NonConsumable;
         [SerializeField] private Sprite _icon;
-        [SerializeField][Min(0)] private int _coinsReward;
+        [SerializeField][Min(0)] private long _coinsReward;
 
         public string Id => _id;
 
@@ -19,7 +19,7 @@ namespace BattleBase.PurchaseService
 
         public Sprite Icon => _icon;
 
-        public int CoinsReward => _coinsReward;
+        public long CoinsReward => _coinsReward;
 
         public bool IsConsumable => _type == PurchaseType.Consumable;
     }

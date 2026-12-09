@@ -33,6 +33,6 @@ namespace BattleBase.Gameplay.Map
 
         public float UpgradeActrosCoefficient => _upgradeActrosCoefficient;
 
-        public int CreditsForFirstVictory => _creditsForFirstVictory;
+        public long CreditsForFirstVictory => _creditsForFirstVictory;
     }
 }
