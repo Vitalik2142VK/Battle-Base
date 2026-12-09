@@ -29,6 +29,14 @@ namespace BattleBase.Gameplay.Map
 
         private int TerritoriesCount => _territoryConfigs.Count;
 
+        public bool IsTerritoryConquered(int index)
+        {
+            if (index < 0 || index >= TerritoriesCount)
+                throw new ArgumentOutOfRangeException(nameof(index));
+
+            return _territoryData.IsTerritoryConquered(index);
+        }
+
         public void SetSelectedTerritoryIndex(int index)
         {
             if (index < 0 || index >= TerritoriesCount)

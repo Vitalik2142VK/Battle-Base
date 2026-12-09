@@ -17,10 +17,11 @@ namespace BattleBase.Gameplay.Levels
 
         [SerializeField] private List<CommandBase> _finishCommands;
         [SerializeField] private WinPopUp _winPopUp;
-        [SerializeField] private PopUp _losePopUp;
+        [SerializeField] private RewardPopUp _losePopUp;
         [SerializeField][Min(0f)] private float _fullRewardTimeThresholdInMinutes = 0f;
         [SerializeField][Min(0f)] private float _minimumRewardTimeThresholdInMinutes = 60f;
         [SerializeField][Range(0f, 1f)] private float _minimumRewardCoefficient = 0.1f;
+        [SerializeField][Range(0f, 1f)] private float _loseRewardCoefficient = 0.3f;
 
         private ILeaderboardScoreService _leaderboardScoreService;
         private IWinStateController _winStateController;
@@ -84,11 +85,8 @@ namespace BattleBase.Gameplay.Levels
                 bool isFirstWin = _territoriesModel.TryMarkTerritoryConquered(territoryIndex);
                 long creditsForFirstVictory = _territoriesModel.GetCreditsForFirstVictory(territoryIndex);
                 long baseCredits = isFirstWin ? creditsForFirstVictory : 0;
-                float elapsedSeconds = Time.time - _levelStartTime;
-                float elapsedMinutes = elapsedSeconds / SecondsPerMinute;
+                float elapsedMinutes = CalculateElapsedMinutes();
                 long additionalCredits = CalculateTimeBasedAdditionalCredits(creditsForFirstVictory, elapsedMinutes);
-
-                //todo temporarily
                 int leaderboardScore = _scoreCalculator.Calculate();
                 _leaderboardScoreService.AddScore(leaderboardScore);
 
@@ -98,12 +96,31 @@ namespace BattleBase.Gameplay.Levels
             }
             else
             {
-                _losePopUp.Show();
+                ShowLoseReward();
             }
+        }
+
+        private void ShowLoseReward()
+        {
+            int territoryIndex = _territoriesModel.SelectedTerritoryIndex;
+            bool isTerritoryConquered = _territoriesModel.IsTerritoryConquered(territoryIndex);
+            long creditsForFirstVictory = _territoriesModel.GetCreditsForFirstVictory(territoryIndex);
+            long victoryBaseCredits = isTerritoryConquered ? 0 : creditsForFirstVictory;
+            float elapsedMinutes = CalculateElapsedMinutes();
+            long victoryAdditionalCredits = CalculateTimeBasedAdditionalCredits(creditsForFirstVictory, elapsedMinutes);
+            long baseCredits = ScaleCredits(victoryBaseCredits, _loseRewardCoefficient);
+            long additionalCredits = ScaleCredits(victoryAdditionalCredits, _loseRewardCoefficient);
+
+            _creditsModel.Increase(baseCredits + additionalCredits);
+            _losePopUp.Show();
+            _losePopUp.ShowCredits(baseCredits, additionalCredits);
         }
 
         private void OnRewardIncreased(long creditsToAdd) =>
             _creditsModel.Increase(creditsToAdd);
+
+        private float CalculateElapsedMinutes() =>
+            (Time.time - _levelStartTime) / SecondsPerMinute;
 
         private long CalculateTimeBasedAdditionalCredits(long maximumAdditionalCredits, float elapsedMinutes)
         {
