@@ -82,11 +82,11 @@ namespace BattleBase.Gameplay.Levels
             {
                 int territoryIndex = _territoriesModel.SelectedTerritoryIndex;
                 bool isFirstWin = _territoriesModel.TryMarkTerritoryConquered(territoryIndex);
-                int creditsForFirstVictory = _territoriesModel.GetCreditsForFirstVictory(territoryIndex);
-                int baseCredits = isFirstWin ? creditsForFirstVictory : 0;
+                long creditsForFirstVictory = _territoriesModel.GetCreditsForFirstVictory(territoryIndex);
+                long baseCredits = isFirstWin ? creditsForFirstVictory : 0;
                 float elapsedSeconds = Time.time - _levelStartTime;
                 float elapsedMinutes = elapsedSeconds / SecondsPerMinute;
-                int additionalCredits = CalculateTimeBasedAdditionalCredits(creditsForFirstVictory, elapsedMinutes);
+                long additionalCredits = CalculateTimeBasedAdditionalCredits(creditsForFirstVictory, elapsedMinutes);
 
                 //todo temporarily
                 int leaderboardScore = _scoreCalculator.Calculate();
@@ -102,10 +102,10 @@ namespace BattleBase.Gameplay.Levels
             }
         }
 
-        private void OnRewardIncreased(int creditsToAdd) =>
+        private void OnRewardIncreased(long creditsToAdd) =>
             _creditsModel.Increase(creditsToAdd);
 
-        private int CalculateTimeBasedAdditionalCredits(int maximumAdditionalCredits, float elapsedMinutes)
+        private long CalculateTimeBasedAdditionalCredits(long maximumAdditionalCredits, float elapsedMinutes)
         {
             if (_minimumRewardTimeThresholdInMinutes <= _fullRewardTimeThresholdInMinutes)
                 return elapsedMinutes <= _fullRewardTimeThresholdInMinutes ? maximumAdditionalCredits : 0;
@@ -114,14 +114,17 @@ namespace BattleBase.Gameplay.Levels
                 return maximumAdditionalCredits;
 
             if (elapsedMinutes >= _minimumRewardTimeThresholdInMinutes)
-                return Mathf.RoundToInt(maximumAdditionalCredits * (_minimumRewardCoefficient));
+                return ScaleCredits(maximumAdditionalCredits, _minimumRewardCoefficient);
 
             float normalizedTime = (elapsedMinutes - _fullRewardTimeThresholdInMinutes) /
                                    (_minimumRewardTimeThresholdInMinutes - _fullRewardTimeThresholdInMinutes);
 
             float currentRewardCoefficient = Mathf.Lerp(1f, _minimumRewardCoefficient, normalizedTime);
 
-            return Mathf.RoundToInt(maximumAdditionalCredits * (currentRewardCoefficient));
+            return ScaleCredits(maximumAdditionalCredits, currentRewardCoefficient);
         }
+
+        private static long ScaleCredits(long credits, float coefficient) =>
+            (long)Math.Round((double)credits * coefficient);
     }
 }

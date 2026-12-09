@@ -16,9 +16,9 @@ namespace BattleBase.ShopSystem
 
         public event Action Changed;
 
-        public int Value { get; private set; }
+        public long Value { get; private set; }
 
-        public bool CanSpend(int value)
+        public bool CanSpend(long value)
         {
             if (value < 0)
                 throw new ArgumentOutOfRangeException(nameof(value), value, "Value must be positive");
@@ -26,7 +26,7 @@ namespace BattleBase.ShopSystem
             return value <= Value;
         }
 
-        public bool TrySpend(int value)
+        public bool TrySpend(long value)
         {
             if (CanSpend(value))
             {
@@ -40,7 +40,7 @@ namespace BattleBase.ShopSystem
             return false;
         }
 
-        public void Increase(int value)
+        public void Increase(long value)
         {
             if (value < 0)
                 throw new ArgumentOutOfRangeException(nameof(value), value, "Value must be positive");

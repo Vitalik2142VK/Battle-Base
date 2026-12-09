@@ -7,7 +7,7 @@ namespace BattleBase.SaveService
     [Serializable]
     public class ShopData : IShopData
     {
-        [SerializeField] private int _credits = 1000;
+        [SerializeField] private long _credits = 1000;
         [SerializeField] private List<UnitUpgradeData> _unitUpgrades = new();
 
         public ShopData() { }
@@ -25,7 +25,7 @@ namespace BattleBase.SaveService
                 _unitUpgrades.Add(new(item));
         }
 
-        public int Credits => _credits;
+        public long Credits => _credits;
 
         public IReadOnlyList<IUnitUpgradeData> UnitsUpgrades => _unitUpgrades;
 
@@ -47,7 +47,7 @@ namespace BattleBase.SaveService
                 _unitUpgrades.Add(new(unitUPgrade));
         }
 
-        public void SetCredits(int value) =>
+        public void SetCredits(long value) =>
             _credits = value;
 
         public bool IsDiffersFrom(IShopData other)

@@ -65,7 +65,7 @@ namespace BattleBase.Gameplay.Map
             return false;
         }
 
-        public int GetCreditsForFirstVictory(int index) =>
+        public long GetCreditsForFirstVictory(int index) =>
             GetTerritoryInfo(index).CreditsForFirstVictory;
 
         public bool TryGetFirstUnconqueredTerritoryIndex(out int index)
