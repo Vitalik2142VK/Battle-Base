@@ -1,11 +1,11 @@
-using System;
 using BattleBase.SaveService;
 
 namespace YG
 {
-    [Serializable]
+    [System.Serializable]
     public partial class SavesYG
     {
         public JsonSavesData SavesData = new();
+        public int idSave;
     }
 }

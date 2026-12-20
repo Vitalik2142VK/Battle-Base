@@ -52,8 +52,7 @@ namespace BattleBase.Gameplay.Levels
             {
                 Debug.LogWarning(
                     $"{nameof(_minimumRewardTimeThresholdInMinutes)} должен быть больше {nameof(_fullRewardTimeThresholdInMinutes)} — " +
-                    $"иначе time-based награда работает в бинарном режиме (полная/ноль), " +
-                    $"{nameof(_minimumRewardCoefficient)} в нём НЕ применяется.",
+                    $"иначе временная шкала вырождается и {nameof(_minimumRewardCoefficient)} в нём НЕ применяется.",
                     this);
             }
         }
@@ -86,7 +85,7 @@ namespace BattleBase.Gameplay.Levels
                 long creditsForFirstVictory = _territoriesModel.GetCreditsForFirstVictory(territoryIndex);
                 long baseCredits = isFirstWin ? creditsForFirstVictory : 0;
                 float elapsedMinutes = CalculateElapsedMinutes();
-                long additionalCredits = CalculateTimeBasedAdditionalCredits(creditsForFirstVictory, elapsedMinutes);
+                long additionalCredits = CalculateTimeBasedAdditionalCreditsForVictory(creditsForFirstVictory, elapsedMinutes);
                 int leaderboardScore = _scoreCalculator.Calculate();
                 _leaderboardScoreService.AddScore(leaderboardScore);
 
@@ -107,7 +106,7 @@ namespace BattleBase.Gameplay.Levels
             long creditsForFirstVictory = _territoriesModel.GetCreditsForFirstVictory(territoryIndex);
             long victoryBaseCredits = isTerritoryConquered ? 0 : creditsForFirstVictory;
             float elapsedMinutes = CalculateElapsedMinutes();
-            long victoryAdditionalCredits = CalculateTimeBasedAdditionalCredits(creditsForFirstVictory, elapsedMinutes);
+            long victoryAdditionalCredits = CalculateTimeBasedAdditionalCreditsForDefeat(creditsForFirstVictory, elapsedMinutes);
             long baseCredits = ScaleCredits(victoryBaseCredits, _loseRewardCoefficient);
             long additionalCredits = ScaleCredits(victoryAdditionalCredits, _loseRewardCoefficient);
 
@@ -122,7 +121,7 @@ namespace BattleBase.Gameplay.Levels
         private float CalculateElapsedMinutes() =>
             (Time.time - _levelStartTime) / SecondsPerMinute;
 
-        private long CalculateTimeBasedAdditionalCredits(long maximumAdditionalCredits, float elapsedMinutes)
+        private long CalculateTimeBasedAdditionalCreditsForVictory(long maximumAdditionalCredits, float elapsedMinutes)
         {
             if (_minimumRewardTimeThresholdInMinutes <= _fullRewardTimeThresholdInMinutes)
                 return elapsedMinutes <= _fullRewardTimeThresholdInMinutes ? maximumAdditionalCredits : 0;
@@ -137,6 +136,25 @@ namespace BattleBase.Gameplay.Levels
                                    (_minimumRewardTimeThresholdInMinutes - _fullRewardTimeThresholdInMinutes);
 
             float currentRewardCoefficient = Mathf.Lerp(1f, _minimumRewardCoefficient, normalizedTime);
+
+            return ScaleCredits(maximumAdditionalCredits, currentRewardCoefficient);
+        }
+
+        private long CalculateTimeBasedAdditionalCreditsForDefeat(long maximumAdditionalCredits, float elapsedMinutes)
+        {
+            if (_minimumRewardTimeThresholdInMinutes <= _fullRewardTimeThresholdInMinutes)
+                return elapsedMinutes <= _fullRewardTimeThresholdInMinutes ? 0 : maximumAdditionalCredits;
+
+            if (elapsedMinutes <= _fullRewardTimeThresholdInMinutes)
+                return ScaleCredits(maximumAdditionalCredits, _minimumRewardCoefficient);
+
+            if (elapsedMinutes >= _minimumRewardTimeThresholdInMinutes)
+                return maximumAdditionalCredits;
+
+            float normalizedTime = (elapsedMinutes - _fullRewardTimeThresholdInMinutes) /
+                                   (_minimumRewardTimeThresholdInMinutes - _fullRewardTimeThresholdInMinutes);
+
+            float currentRewardCoefficient = Mathf.Lerp(_minimumRewardCoefficient, 1f, normalizedTime);
 
             return ScaleCredits(maximumAdditionalCredits, currentRewardCoefficient);
         }
