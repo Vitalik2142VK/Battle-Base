@@ -46,6 +46,14 @@ namespace BattleBase.UI.Buttons
         public void SetActive(bool isActive) =>
             gameObject.SetActive(isActive);
 
+        public void SetInteractable(bool isInteractable)
+        {
+            if (_button == null)
+                throw new NullReferenceException(nameof(_button));
+
+            _button.interactable = isInteractable;
+        }
+
         public void Hide() =>
             gameObject.SetActive(false);
 

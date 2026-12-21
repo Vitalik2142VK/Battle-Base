@@ -16,12 +16,17 @@ namespace BattleBase.Utils
             _waitingTime = 0;
         }
 
+        public float RemainingTime => Math.Max(0f, _waitingTime);
+
         public bool IsTimeUp => _waitingTime <= 0;
 
         public void Tick(float delta)
         {
-            if (delta <= 0)
+            if (delta < 0)
                 throw new ArgumentOutOfRangeException(nameof(delta));
+
+            if (delta == 0)
+                return;
 
             if (IsTimeUp == false)
                 _waitingTime -= delta;

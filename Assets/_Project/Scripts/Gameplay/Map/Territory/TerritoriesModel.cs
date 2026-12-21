@@ -29,6 +29,24 @@ namespace BattleBase.Gameplay.Map
 
         private int TerritoriesCount => _territoryConfigs.Count;
 
+        public int GetMaxConqueredTerritoryIndex()
+        {
+            IReadOnlyList<int> indices = ConqueredTerritoryIndices;
+
+            if (indices.Count == 0)
+                return 0;
+
+            int maximum = 0;
+
+            foreach (int index in indices)
+            {
+                if (index > maximum)
+                    maximum = index;
+            }
+
+            return maximum;
+        }
+
         public bool IsTerritoryConquered(int index)
         {
             if (index < 0 || index >= TerritoriesCount)
