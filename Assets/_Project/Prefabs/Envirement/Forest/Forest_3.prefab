@@ -36,6 +36,13 @@ Transform:
   - {fileID: 5564073365446790422}
   - {fileID: 1230889154568808705}
   - {fileID: 8315151507260665722}
+  - {fileID: 3260272683678399530}
+  - {fileID: 1590451662184301887}
+  - {fileID: 2654440876980360426}
+  - {fileID: 6106571906002931511}
+  - {fileID: 1746745585764811872}
+  - {fileID: 4275567302303514089}
+  - {fileID: 6408821750952677178}
   - {fileID: 4503764360203048949}
   - {fileID: 2128199785333749938}
   - {fileID: 7686882243772163229}
@@ -58,13 +65,6 @@ Transform:
   - {fileID: 2800362166916654763}
   - {fileID: 9188834876949562266}
   - {fileID: 5971884502858222986}
-  - {fileID: 3260272683678399530}
-  - {fileID: 2654440876980360426}
-  - {fileID: 6106571906002931511}
-  - {fileID: 1746745585764811872}
-  - {fileID: 4275567302303514089}
-  - {fileID: 1590451662184301887}
-  - {fileID: 6408821750952677178}
   - {fileID: 3412568900868011396}
   - {fileID: 5383024359664191053}
   - {fileID: 2923864189112976893}
@@ -207,7 +207,7 @@ MonoBehaviour:
   _renderers:
   - {fileID: 4453957201441661139}
   _targetMaterial: {fileID: 2100000, guid: 0799a1e95665ef14f8fe2cbcd4ba3dc4, type: 2}
-  _currentColor: {r: 0.7019608, g: 0.8784314, b: 0.36078432, a: 1}
+  _currentColor: {r: 0.5058824, g: 0.6431373, b: 0.22745098, a: 1}
   _isChangedChilds: 0
 --- !u!114 &3298936359425817882
 MonoBehaviour:
@@ -224,7 +224,7 @@ MonoBehaviour:
   _renderers:
   - {fileID: 4453957201441661139}
   _targetMaterial: {fileID: 2100000, guid: 7c6d76e323fa91d4a90d1373aa5d01f7, type: 2}
-  _currentColor: {r: 0.71228945, g: 0.8773585, b: 0.39315593, a: 1}
+  _currentColor: {r: 0.5137255, g: 0.6313726, b: 0.2784314, a: 1}
   _isChangedChilds: 0
 --- !u!1 &9155023853534652556
 GameObject:
@@ -363,6 +363,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Hill_Moss_05 (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 6151434922055835248, guid: 75592be7547d36546993904b60db608f,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -382,6 +387,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 7661150821172052053, guid: e7c1dc0119009a7499f0c0a80c03aa6b,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 8165338819047498112, guid: e7c1dc0119009a7499f0c0a80c03aa6b,
         type: 3}
       propertyPath: m_Name
@@ -541,6 +551,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6665465677757911862, guid: 8b3d1fe713c2c7b45bbb7467f5d0430e,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -630,6 +645,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Hill_Moss_01
       objectReference: {fileID: 0}
+    - target: {fileID: 1183492964118008058, guid: ce664f3c9a9d2b04b97c7724b18f6922,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -649,6 +669,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 855745955724781643, guid: 74db4d29376d7cc47be42a808c91a7e6,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 1216187513632999838, guid: 74db4d29376d7cc47be42a808c91a7e6,
         type: 3}
       propertyPath: m_Name
@@ -738,6 +763,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 7414009977178846153, guid: 02eb798053977e3438b926c5f77eba9f,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 8550354474008152230, guid: 02eb798053977e3438b926c5f77eba9f,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -827,6 +857,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 7092149882797718867, guid: 23a3d5888f5714a49adc338879729be7,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 8225627231257593404, guid: 23a3d5888f5714a49adc338879729be7,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -986,6 +1021,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Birch_Tree_01 (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 3785865540283536511, guid: 2b651c97152348c44a08dfa5219a0061,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1179,6 +1219,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4385540485097802463, guid: 226cecd9e3bf0194886dc659f7269f0e,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1268,6 +1313,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Birch_Tree_01 (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 3785865540283536511, guid: 2b651c97152348c44a08dfa5219a0061,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1456,6 +1506,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Hill_Moss_05 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 6151434922055835248, guid: 75592be7547d36546993904b60db608f,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1545,6 +1600,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4581334651034303142, guid: 72a7736c356acdd4bb97bf50a115654a,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1564,6 +1624,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 7514510871603261795, guid: 76f0b98edbc472b449be885f75781675,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 8306919898707562678, guid: 76f0b98edbc472b449be885f75781675,
         type: 3}
       propertyPath: m_Name
@@ -1723,6 +1788,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Stone_Plateau_Moss_Grown_02 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 1433661824533031494, guid: 1eb7ef9a51292664599712d914756218,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1812,6 +1882,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4385540485097802463, guid: 226cecd9e3bf0194886dc659f7269f0e,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1831,6 +1906,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 7208770312383436556, guid: 2554008d6447a2540b44e55f0c0b576e,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 8377151309574368355, guid: 2554008d6447a2540b44e55f0c0b576e,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -2079,6 +2159,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Bush_06 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 3878652156097707628, guid: 49f8e15e7b343d649aa36ed8c89fb154,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2098,6 +2183,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 825866448946093239, guid: c4d3b8311a0f8374f821e4538bebad6b,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 1186396517694963042, guid: c4d3b8311a0f8374f821e4538bebad6b,
         type: 3}
       propertyPath: m_Name
@@ -2187,6 +2277,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 7812457971289516078, guid: be76f18816e5b8e43a171e3ae19d7732,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 8605131293586278907, guid: be76f18816e5b8e43a171e3ae19d7732,
         type: 3}
       propertyPath: m_Name
@@ -2424,6 +2519,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 2699181173809814813, guid: a524090786e7ba545bd5ce3d24c9a3fb,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 3836581064361698930, guid: a524090786e7ba545bd5ce3d24c9a3fb,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -2513,6 +2613,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 4949699059372653253, guid: 9bf5379b9e8ca624db628c3c4fda3bf8,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 6123753982434345386, guid: 9bf5379b9e8ca624db628c3c4fda3bf8,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -2602,6 +2707,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 7341379303424622709, guid: 0310d4ba3f2efda4f866b7c125742f3f,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 8478867734864100122, guid: 0310d4ba3f2efda4f866b7c125742f3f,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -2761,6 +2871,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Hill_Moss_12 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 8325862378205471339, guid: 6cf4b766e7db1d746a3f50fa2cc2b2e8,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2780,6 +2895,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 6967810034007033613, guid: 7a0ac6f72e36fe4409c77de06825c1e3,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 8140694566672776290, guid: 7a0ac6f72e36fe4409c77de06825c1e3,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -2939,6 +3059,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1843935460699273179, guid: 83c6e38ec8a842e41be8605562b3f1ac,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2958,6 +3083,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 4949699059372653253, guid: 9bf5379b9e8ca624db628c3c4fda3bf8,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 6123753982434345386, guid: 9bf5379b9e8ca624db628c3c4fda3bf8,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -3117,6 +3247,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Bush_06 (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 3878652156097707628, guid: 49f8e15e7b343d649aa36ed8c89fb154,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3206,6 +3341,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4089315828126753744, guid: 91c79da37cf12a545a4beff58132b6b5,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3225,6 +3365,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 1053026602924931473, guid: 5e08d3129734957419db122544784b2b,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 1557654404261206084, guid: 5e08d3129734957419db122544784b2b,
         type: 3}
       propertyPath: m_Name
@@ -3314,6 +3459,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 7505672556485500881, guid: 45691307a65046943829ee27f023bff0,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 8298301349080661508, guid: 45691307a65046943829ee27f023bff0,
         type: 3}
       propertyPath: m_Name
@@ -3413,6 +3563,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 4678698562864853302, guid: 70369898052d483408abefd28ef9452f,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 5811120513307593305, guid: 70369898052d483408abefd28ef9452f,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -3577,6 +3732,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Stone_Plateau_Moss_Grown_02
       objectReference: {fileID: 0}
+    - target: {fileID: 1433661824533031494, guid: 1eb7ef9a51292664599712d914756218,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3666,6 +3826,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Hill_Moss_12
       objectReference: {fileID: 0}
+    - target: {fileID: 8325862378205471339, guid: 6cf4b766e7db1d746a3f50fa2cc2b2e8,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3685,6 +3850,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 7092149882797718867, guid: 23a3d5888f5714a49adc338879729be7,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 8225627231257593404, guid: 23a3d5888f5714a49adc338879729be7,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -3844,6 +4014,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Birch_Tree_01 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 3785865540283536511, guid: 2b651c97152348c44a08dfa5219a0061,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3863,6 +4038,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 6997294775062785359, guid: 38d19f7ee5af4ad4e83fbafca4f87928,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 8165112277109806624, guid: 38d19f7ee5af4ad4e83fbafca4f87928,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -3952,6 +4132,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 7341379303424622709, guid: 0310d4ba3f2efda4f866b7c125742f3f,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 8478867734864100122, guid: 0310d4ba3f2efda4f866b7c125742f3f,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -4111,6 +4296,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1858123385231793302, guid: 512b72c73a22e904d87662ebca8eb1e1,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4200,6 +4390,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4385540485097802463, guid: 226cecd9e3bf0194886dc659f7269f0e,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4289,6 +4484,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6874212001856639337, guid: 60b67b5911d3ff54c8f5ba26572c42e0,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4378,6 +4578,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Birch_Tree_01 (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 3785865540283536511, guid: 2b651c97152348c44a08dfa5219a0061,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4467,6 +4672,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -4.368
       objectReference: {fileID: 0}
+    - target: {fileID: 6479235073541083726, guid: 3ee88465a9f93d34aa02852093f1a2a3,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4556,6 +4766,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4385540485097802463, guid: 226cecd9e3bf0194886dc659f7269f0e,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4645,6 +4860,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6665465677757911862, guid: 8b3d1fe713c2c7b45bbb7467f5d0430e,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4734,6 +4954,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Birch_Tree_01
       objectReference: {fileID: 0}
+    - target: {fileID: 3785865540283536511, guid: 2b651c97152348c44a08dfa5219a0061,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4823,6 +5048,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6713743752430649496, guid: 36aeb7e90ed5c1f4f90cdb0fce00c124,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4912,6 +5142,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1767861789179392697, guid: 6c33f37e17991614daacf8af03de5311,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4931,6 +5166,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 7341379303424622709, guid: 0310d4ba3f2efda4f866b7c125742f3f,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 8478867734864100122, guid: 0310d4ba3f2efda4f866b7c125742f3f,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -5090,6 +5330,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 7.814
       objectReference: {fileID: 0}
+    - target: {fileID: 4089315828126753744, guid: 91c79da37cf12a545a4beff58132b6b5,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5179,6 +5424,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Hill_Moss_12 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 8325862378205471339, guid: 6cf4b766e7db1d746a3f50fa2cc2b2e8,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5198,6 +5448,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 7639801238961133101, guid: 61bf6bd1608ef6142b5d9e1dae1bcbd3,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 8144472747078170616, guid: 61bf6bd1608ef6142b5d9e1dae1bcbd3,
         type: 3}
       propertyPath: m_Name
@@ -5287,6 +5542,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 7400047694502567587, guid: cc2afcc32faee444fb344130c93168ac,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 8573003175598613964, guid: cc2afcc32faee444fb344130c93168ac,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -5376,6 +5636,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 7092149882797718867, guid: 23a3d5888f5714a49adc338879729be7,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 8225627231257593404, guid: 23a3d5888f5714a49adc338879729be7,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -5465,6 +5730,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 2773304107659350182, guid: d6e41ae0c9b3fe147a8bb3d6c589d2f7,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 3906852579572001737, guid: d6e41ae0c9b3fe147a8bb3d6c589d2f7,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -5624,6 +5894,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4092927779454737268, guid: e0b151bed98b5ae4db756fb97a2be420,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5713,6 +5988,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4385540485097802463, guid: 226cecd9e3bf0194886dc659f7269f0e,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5802,6 +6082,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 9044310109500504175, guid: 2cf20b5ca5e4d9740afa52f021232be8,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5891,6 +6176,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4385540485097802463, guid: 226cecd9e3bf0194886dc659f7269f0e,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5980,6 +6270,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2227210100689776160, guid: 9cbcd67d56035dd42b15e40c5beaec8e,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6069,6 +6364,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Birch_Tree_01 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 3785865540283536511, guid: 2b651c97152348c44a08dfa5219a0061,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6088,6 +6388,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 2699181173809814813, guid: a524090786e7ba545bd5ce3d24c9a3fb,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 3836581064361698930, guid: a524090786e7ba545bd5ce3d24c9a3fb,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -6247,6 +6552,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2227210100689776160, guid: 9cbcd67d56035dd42b15e40c5beaec8e,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6336,6 +6646,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Hill_Moss_05
       objectReference: {fileID: 0}
+    - target: {fileID: 6151434922055835248, guid: 75592be7547d36546993904b60db608f,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6459,6 +6774,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 7092149882797718867, guid: 23a3d5888f5714a49adc338879729be7,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 8225627231257593404, guid: 23a3d5888f5714a49adc338879729be7,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -6618,6 +6938,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4385540485097802463, guid: 226cecd9e3bf0194886dc659f7269f0e,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6707,6 +7032,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1843935460699273179, guid: 83c6e38ec8a842e41be8605562b3f1ac,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6796,6 +7126,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 6.327
       objectReference: {fileID: 0}
+    - target: {fileID: 4385540485097802463, guid: 226cecd9e3bf0194886dc659f7269f0e,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6885,6 +7220,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Bush_06 (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 3878652156097707628, guid: 49f8e15e7b343d649aa36ed8c89fb154,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6974,6 +7314,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4089315828126753744, guid: 91c79da37cf12a545a4beff58132b6b5,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7112,6 +7457,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 7341379303424622709, guid: 0310d4ba3f2efda4f866b7c125742f3f,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 8478867734864100122, guid: 0310d4ba3f2efda4f866b7c125742f3f,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -7271,6 +7621,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1826619883998212558, guid: 589ad7bdedfb5984bb969e612fd8f381,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7360,6 +7715,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Bush_06 (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 3878652156097707628, guid: 49f8e15e7b343d649aa36ed8c89fb154,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7379,6 +7739,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 7514510871603261795, guid: 76f0b98edbc472b449be885f75781675,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 8306919898707562678, guid: 76f0b98edbc472b449be885f75781675,
         type: 3}
       propertyPath: m_Name
@@ -7637,6 +8002,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1734853819894663299, guid: a20b60c4c8602c2469e65b1e3408ce0d,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7656,6 +8026,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 855745955724781643, guid: 74db4d29376d7cc47be42a808c91a7e6,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 1216187513632999838, guid: 74db4d29376d7cc47be42a808c91a7e6,
         type: 3}
       propertyPath: m_Name
@@ -7815,6 +8190,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2227210100689776160, guid: 9cbcd67d56035dd42b15e40c5beaec8e,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7834,6 +8214,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 7092149882797718867, guid: 23a3d5888f5714a49adc338879729be7,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 8225627231257593404, guid: 23a3d5888f5714a49adc338879729be7,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -7993,6 +8378,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Bush_06 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 3878652156097707628, guid: 49f8e15e7b343d649aa36ed8c89fb154,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8082,6 +8472,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 9044310109500504175, guid: 2cf20b5ca5e4d9740afa52f021232be8,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8171,6 +8566,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 4.575
       objectReference: {fileID: 0}
+    - target: {fileID: 2227210100689776160, guid: 9cbcd67d56035dd42b15e40c5beaec8e,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8260,6 +8660,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Bush_06 (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 3878652156097707628, guid: 49f8e15e7b343d649aa36ed8c89fb154,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8349,6 +8754,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Deadfall_01
       objectReference: {fileID: 0}
+    - target: {fileID: 5958541232554660703, guid: 139a5848bcccbf3498a1eae7337f1c44,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8438,6 +8848,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Bush_06
       objectReference: {fileID: 0}
+    - target: {fileID: 3878652156097707628, guid: 49f8e15e7b343d649aa36ed8c89fb154,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8636,6 +9051,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Bush_06 (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 3878652156097707628, guid: 49f8e15e7b343d649aa36ed8c89fb154,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8725,6 +9145,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 9044310109500504175, guid: 2cf20b5ca5e4d9740afa52f021232be8,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8744,6 +9169,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 489014852026972124, guid: c8134dd87be4906419f13922ddc5bf4f,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 1621991540713508019, guid: c8134dd87be4906419f13922ddc5bf4f,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -8903,6 +9333,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Birch_Tree_01 (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 3785865540283536511, guid: 2b651c97152348c44a08dfa5219a0061,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8922,6 +9357,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 7812457971289516078, guid: be76f18816e5b8e43a171e3ae19d7732,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 8605131293586278907, guid: be76f18816e5b8e43a171e3ae19d7732,
         type: 3}
       propertyPath: m_Name
@@ -9011,6 +9451,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 4949699059372653253, guid: 9bf5379b9e8ca624db628c3c4fda3bf8,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 6123753982434345386, guid: 9bf5379b9e8ca624db628c3c4fda3bf8,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -9274,6 +9719,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Hill_Moss_05 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 6151434922055835248, guid: 75592be7547d36546993904b60db608f,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9363,6 +9813,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6479235073541083726, guid: 3ee88465a9f93d34aa02852093f1a2a3,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9382,6 +9837,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 825866448946093239, guid: c4d3b8311a0f8374f821e4538bebad6b,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 1186396517694963042, guid: c4d3b8311a0f8374f821e4538bebad6b,
         type: 3}
       propertyPath: m_Name
@@ -9471,6 +9931,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 7400047694502567587, guid: cc2afcc32faee444fb344130c93168ac,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 8573003175598613964, guid: cc2afcc32faee444fb344130c93168ac,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -9630,6 +10095,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Ramp_Moss_Grown_03
       objectReference: {fileID: 0}
+    - target: {fileID: 3915449851917145519, guid: 3f49814bf048d614990c25eb69ef0074,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9649,6 +10119,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6345789084104465114}
     m_Modifications:
+    - target: {fileID: 7661150821172052053, guid: e7c1dc0119009a7499f0c0a80c03aa6b,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     - target: {fileID: 8165338819047498112, guid: e7c1dc0119009a7499f0c0a80c03aa6b,
         type: 3}
       propertyPath: m_Name
@@ -9808,6 +10283,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6665465677757911862, guid: 8b3d1fe713c2c7b45bbb7467f5d0430e,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1d5399f0dbc4a034685a25ba93104290, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
