@@ -10,22 +10,22 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 7c49f31152e66054f99da1622b0cebef, type: 3}
-  m_Name: TerritoryConfig 5
+  m_Name: TerritoryConfig 3+
   m_EditorClassIdentifier: 
   _territoryName:
     _ru:
-      _text: "\u0420\u0436\u0430\u0432\u044B\u0435 \u043F\u0443\u0441\u0442\u043E\u0448\u0438"
+      _text: "\u0421\u043D\u0435\u0436\u043D\u044B\u0435 \u043F\u043E\u043B\u044F"
     _en:
-      _text: The Rusty Wastelands
+      _text: Snowy fields
     _tr:
-      _text: "Pasl\u0131 \xE7orak araziler"
-  _environmentConfig: {fileID: 11400000, guid: 9d8b1202965099b4c952e373900385c1, type: 2}
-  _creditsForFirstVictory: 7600
+      _text: "Karl\u0131 tarlalar"
+  _environmentConfig: {fileID: 11400000, guid: a653b00bca2194e47a2d2c03bad3d5de, type: 2}
+  _creditsForFirstVictory: 5200
   _brainConfig: {fileID: 11400000, guid: 0d5f6409113ae0e4c86bab507b6da38d, type: 2}
-  _upgradeActrosCoefficient: 0.05
+  _upgradeActrosCoefficient: 0.02
   _actorsToOpen:
-  - {fileID: 11400000, guid: 4bfe99f3fe6e0c14db0c9497080e03d8, type: 2}
-  - {fileID: 11400000, guid: 2069bf6504a12de4ab3c8e86cca4cef6, type: 2}
+  - {fileID: 11400000, guid: eacfd7c0f370f984ab0e4855bf213890, type: 2}
+  - {fileID: 11400000, guid: e5cdd49978f695d4ba531e6dbe34705c, type: 2}
   _bannedActors:
   - {fileID: 11400000, guid: 1f46563fef4f1a74596c038054377828, type: 2}
   - {fileID: 11400000, guid: fff000a41cc816645b915be5714638b3, type: 2}
@@ -47,6 +47,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 8740b58b78f8fdf46b3c08ec0603ada1, type: 2}
   - {fileID: 11400000, guid: e587a36f43eff694bbf1c201fc3498c5, type: 2}
   - {fileID: 11400000, guid: 9f81944311ed51b439dcd449efc2e5fd, type: 2}
+  - {fileID: 11400000, guid: 2069bf6504a12de4ab3c8e86cca4cef6, type: 2}
   - {fileID: 11400000, guid: 292c450663b84384f968d6d256496423, type: 2}
   - {fileID: 11400000, guid: a01aceef08e36ba478d1e585dd4a12f7, type: 2}
   - {fileID: 11400000, guid: 02fa36878b40eea4a9291d54966cc15e, type: 2}

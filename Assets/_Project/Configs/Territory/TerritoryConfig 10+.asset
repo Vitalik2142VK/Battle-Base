@@ -10,21 +10,20 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 7c49f31152e66054f99da1622b0cebef, type: 3}
-  m_Name: TerritoryConfig 9
+  m_Name: TerritoryConfig 10+
   m_EditorClassIdentifier: 
   _territoryName:
     _ru:
-      _text: "\u0412\u044B\u0436\u0436\u0435\u043D\u043D\u0430\u044F \u0441\u0442\u0435\u043F\u044C"
+      _text: "\u0417\u043E\u043B\u043E\u0442\u044B\u0435 \u0434\u044E\u043D\u044B"
     _en:
-      _text: The Scorched Steppe
+      _text: Golden Dunes
     _tr:
-      _text: "Kavrulmu\u015F bozk\u0131r"
-  _environmentConfig: {fileID: 11400000, guid: 245af7d6c4e87e64cb0bcfbdd6bb731a, type: 2}
-  _creditsForFirstVictory: 15500
+      _text: "Alt\u0131n Kumullar"
+  _environmentConfig: {fileID: 11400000, guid: 522db84cf49074b4897c3c28aa49856e, type: 2}
+  _creditsForFirstVictory: 17400
   _brainConfig: {fileID: 11400000, guid: 0d5f6409113ae0e4c86bab507b6da38d, type: 2}
-  _upgradeActrosCoefficient: 0.13
-  _actorsToOpen:
-  - {fileID: 11400000, guid: 4c34700e5c731f14184361f670a61084, type: 2}
+  _upgradeActrosCoefficient: 0.14
+  _actorsToOpen: []
   _bannedActors:
   - {fileID: 11400000, guid: 1f46563fef4f1a74596c038054377828, type: 2}
   - {fileID: 11400000, guid: fff000a41cc816645b915be5714638b3, type: 2}

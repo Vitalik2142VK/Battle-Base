@@ -10,24 +10,25 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 7c49f31152e66054f99da1622b0cebef, type: 3}
-  m_Name: TerritoryConfig 12
+  m_Name: TerritoryConfig 9+
   m_EditorClassIdentifier: 
   _territoryName:
     _ru:
-      _text: "\u0412\u043E\u0441\u0442\u043E\u0447\u043D\u0430\u044F \u0433\u0430\u0432\u0430\u043D\u044C"
+      _text: "\u0412\u044B\u0436\u0436\u0435\u043D\u043D\u0430\u044F \u0441\u0442\u0435\u043F\u044C"
     _en:
-      _text: East Harbor
+      _text: The Scorched Steppe
     _tr:
-      _text: "Do\u011Fu Liman\u0131"
-  _environmentConfig: {fileID: 11400000, guid: 245af7d6c4e87e64cb0bcfbdd6bb731a, type: 2}
-  _creditsForFirstVictory: 22000
+      _text: "Kavrulmu\u015F bozk\u0131r"
+  _environmentConfig: {fileID: 11400000, guid: 3077e87e6a63e77438da6584ae62a1d0, type: 2}
+  _creditsForFirstVictory: 15500
   _brainConfig: {fileID: 11400000, guid: 0d5f6409113ae0e4c86bab507b6da38d, type: 2}
-  _upgradeActrosCoefficient: 0.16
+  _upgradeActrosCoefficient: 0.13
   _actorsToOpen:
-  - {fileID: 11400000, guid: fff000a41cc816645b915be5714638b3, type: 2}
-  - {fileID: 11400000, guid: a9951424d9956a241bc2ebbc9e15ebb5, type: 2}
+  - {fileID: 11400000, guid: 4c34700e5c731f14184361f670a61084, type: 2}
   _bannedActors:
   - {fileID: 11400000, guid: 1f46563fef4f1a74596c038054377828, type: 2}
+  - {fileID: 11400000, guid: fff000a41cc816645b915be5714638b3, type: 2}
+  - {fileID: 11400000, guid: a9951424d9956a241bc2ebbc9e15ebb5, type: 2}
   - {fileID: 11400000, guid: e7d166e9dd6b31441bcb044c577fe4dd, type: 2}
   - {fileID: 11400000, guid: 94758822d26abeb4eaf4b85dfd960720, type: 2}
   - {fileID: 11400000, guid: 9c09f34c8e62cff449901d51a8c8d301, type: 2}

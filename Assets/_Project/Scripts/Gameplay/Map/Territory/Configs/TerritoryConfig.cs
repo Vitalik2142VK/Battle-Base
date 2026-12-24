@@ -34,5 +34,14 @@ namespace BattleBase.Gameplay.Map
         public float UpgradeActrosCoefficient => _upgradeActrosCoefficient;
 
         public long CreditsForFirstVictory => _creditsForFirstVictory;
+#if UNITY_EDITOR
+        public void SetEnvironmentConfig(EnvironmentConfig environmentConfig)
+        {
+            if (environmentConfig == null)
+                throw new System.ArgumentNullException(nameof(environmentConfig));
+
+            _environmentConfig = environmentConfig;
+        }
+#endif
     }
 }
