@@ -10,6 +10,7 @@ namespace BattleBase.SaveService
         [SerializeField] private ColorData _colorData = new();
         [SerializeField] private TerritoriesData _territoryData = new();
         [SerializeField] private ShopData _shopData = new();
+        [SerializeField] private TutorialData _tutorialData = new();
 
         public IVolumeData VolumeData => _volumeData;
 
@@ -18,6 +19,8 @@ namespace BattleBase.SaveService
         public ITerritoriesData TerritoryData => _territoryData;
 
         public IShopData ShopData => _shopData;
+
+        public ITutorialData TutorialData => _tutorialData;
 
         public void SetVolumeData(IVolumeData data) =>
             _volumeData.SetData(data);
@@ -30,5 +33,8 @@ namespace BattleBase.SaveService
 
         public void SetShopData(IShopData data) =>
             _shopData.SetData(data);
+
+        public void SetTutorialData(ITutorialData data) =>
+            _tutorialData.SetData(data);
     }
 }

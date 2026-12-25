@@ -9,5 +9,7 @@ namespace BattleBase.SaveService
         public ITerritoriesData TerritoryData { get; }
 
         public IShopData ShopData { get; }
+
+        public ITutorialData TutorialData { get; }
     }
 }
