@@ -10,22 +10,24 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 7c49f31152e66054f99da1622b0cebef, type: 3}
-  m_Name: TerritoryConfig 17+
+  m_Name: TerritoryConfig 10
   m_EditorClassIdentifier: 
   _territoryName:
     _ru:
-      _text: "\u041A\u043E\u0441\u0442\u044F\u043D\u043E\u0439 \u043F\u0435\u0440\u0435\u0432\u0430\u043B"
+      _text: "\u0417\u043E\u043B\u043E\u0442\u044B\u0435 \u0434\u044E\u043D\u044B"
     _en:
-      _text: Bone Pass
+      _text: Golden Dunes
     _tr:
-      _text: "Kemik Ge\xE7idi"
-  _environmentConfig: {fileID: 11400000, guid: 280b69822e9f63b43acbcf172c94c1b3, type: 2}
-  _creditsForFirstVictory: 120000
-  _brainConfig: {fileID: 11400000, guid: d1e9cac88a791b24bba272ba91239dfd, type: 2}
-  _upgradeActrosCoefficient: 0.215
+      _text: "Alt\u0131n Kumullar"
+  _environmentConfig: {fileID: 11400000, guid: 522db84cf49074b4897c3c28aa49856e, type: 2}
+  _creditsForFirstVictory: 17400
+  _brainConfig: {fileID: 11400000, guid: 0d5f6409113ae0e4c86bab507b6da38d, type: 2}
+  _upgradeActrosCoefficient: 0.14
   _actorsToOpen: []
   _bannedActors:
   - {fileID: 11400000, guid: 1f46563fef4f1a74596c038054377828, type: 2}
+  - {fileID: 11400000, guid: fff000a41cc816645b915be5714638b3, type: 2}
+  - {fileID: 11400000, guid: a9951424d9956a241bc2ebbc9e15ebb5, type: 2}
   - {fileID: 11400000, guid: e7d166e9dd6b31441bcb044c577fe4dd, type: 2}
   - {fileID: 11400000, guid: 94758822d26abeb4eaf4b85dfd960720, type: 2}
   - {fileID: 11400000, guid: 9c09f34c8e62cff449901d51a8c8d301, type: 2}
@@ -42,5 +44,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 1f370d3efda39c944af5597aa43541b1, type: 2}
   - {fileID: 11400000, guid: 8740b58b78f8fdf46b3c08ec0603ada1, type: 2}
   - {fileID: 11400000, guid: e587a36f43eff694bbf1c201fc3498c5, type: 2}
+  - {fileID: 11400000, guid: 9f81944311ed51b439dcd449efc2e5fd, type: 2}
   - {fileID: 11400000, guid: 292c450663b84384f968d6d256496423, type: 2}
   - {fileID: 11400000, guid: 02fa36878b40eea4a9291d54966cc15e, type: 2}

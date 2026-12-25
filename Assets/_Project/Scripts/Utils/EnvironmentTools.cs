@@ -1,6 +1,7 @@
 ﻿using BattleBase.Gameplay.Levels;
 using BattleBase.Gameplay.Map;
 using System.Collections.Generic;
+using UnityEditor;
 using UnityEngine;
 
 namespace BattleBase.Utils
@@ -32,7 +33,14 @@ namespace BattleBase.Utils
                 }
 
                 config.SetEnvironmentConfig(environmentConfig);
+
+#if UNITY_EDITOR
+                EditorUtility.SetDirty(config);
+#endif
             }
+#if UNITY_EDITOR
+            AssetDatabase.SaveAssets(); 
+#endif
         }
 
         [ContextMenu(nameof(CountTerritoryConfig))]

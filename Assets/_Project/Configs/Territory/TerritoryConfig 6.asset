@@ -10,21 +10,20 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 7c49f31152e66054f99da1622b0cebef, type: 3}
-  m_Name: TerritoryConfig 9+
+  m_Name: TerritoryConfig 6
   m_EditorClassIdentifier: 
   _territoryName:
     _ru:
-      _text: "\u0412\u044B\u0436\u0436\u0435\u043D\u043D\u0430\u044F \u0441\u0442\u0435\u043F\u044C"
+      _text: "\u041E\u0431\u0443\u0433\u043B\u0435\u043D\u043D\u0430\u044F \u0437\u0435\u043C\u043B\u044F"
     _en:
-      _text: The Scorched Steppe
+      _text: Charred Ground
     _tr:
-      _text: "Kavrulmu\u015F bozk\u0131r"
-  _environmentConfig: {fileID: 11400000, guid: 3077e87e6a63e77438da6584ae62a1d0, type: 2}
-  _creditsForFirstVictory: 15500
+      _text: "K\xF6m\xFCrle\u015Fmi\u015F Toprak"
+  _environmentConfig: {fileID: 11400000, guid: bfccc9a4745a3054089fab33a3d11256, type: 2}
+  _creditsForFirstVictory: 9700
   _brainConfig: {fileID: 11400000, guid: 0d5f6409113ae0e4c86bab507b6da38d, type: 2}
-  _upgradeActrosCoefficient: 0.13
-  _actorsToOpen:
-  - {fileID: 11400000, guid: 4c34700e5c731f14184361f670a61084, type: 2}
+  _upgradeActrosCoefficient: 0.1
+  _actorsToOpen: []
   _bannedActors:
   - {fileID: 11400000, guid: 1f46563fef4f1a74596c038054377828, type: 2}
   - {fileID: 11400000, guid: fff000a41cc816645b915be5714638b3, type: 2}
@@ -47,4 +46,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: e587a36f43eff694bbf1c201fc3498c5, type: 2}
   - {fileID: 11400000, guid: 9f81944311ed51b439dcd449efc2e5fd, type: 2}
   - {fileID: 11400000, guid: 292c450663b84384f968d6d256496423, type: 2}
+  - {fileID: 11400000, guid: a01aceef08e36ba478d1e585dd4a12f7, type: 2}
   - {fileID: 11400000, guid: 02fa36878b40eea4a9291d54966cc15e, type: 2}
+  - {fileID: 11400000, guid: 4c34700e5c731f14184361f670a61084, type: 2}

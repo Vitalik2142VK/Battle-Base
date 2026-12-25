@@ -10,25 +10,23 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 7c49f31152e66054f99da1622b0cebef, type: 3}
-  m_Name: TerritoryConfig 4+
+  m_Name: TerritoryConfig 15
   m_EditorClassIdentifier: 
   _territoryName:
     _ru:
-      _text: "\u0421\u043D\u0435\u0436\u043D\u0430\u044F \u0440\u0430\u0432\u043D\u0438\u043D\u0430"
+      _text: "\u0421\u043D\u0435\u0436\u043D\u044B\u0439 \u0445\u0440\u0435\u0431\u0435\u0442"
     _en:
-      _text: Snowfield
+      _text: Snowy Ridge
     _tr:
-      _text: "Karl\u0131 Ova"
-  _environmentConfig: {fileID: 11400000, guid: 7257c8dd36ffe774697b7276447a8a28, type: 2}
-  _creditsForFirstVictory: 6400
-  _brainConfig: {fileID: 11400000, guid: 0d5f6409113ae0e4c86bab507b6da38d, type: 2}
-  _upgradeActrosCoefficient: 0.05
+      _text: "Karl\u0131 s\u0131rt"
+  _environmentConfig: {fileID: 11400000, guid: c70fec5a4ed6fa041b04bbdd85aaa350, type: 2}
+  _creditsForFirstVictory: 85000
+  _brainConfig: {fileID: 11400000, guid: d1e9cac88a791b24bba272ba91239dfd, type: 2}
+  _upgradeActrosCoefficient: 0.19
   _actorsToOpen:
-  - {fileID: 11400000, guid: 74e5c17f8ca8b844abacc1f7204ba21f, type: 2}
+  - {fileID: 11400000, guid: 9f81944311ed51b439dcd449efc2e5fd, type: 2}
   _bannedActors:
   - {fileID: 11400000, guid: 1f46563fef4f1a74596c038054377828, type: 2}
-  - {fileID: 11400000, guid: fff000a41cc816645b915be5714638b3, type: 2}
-  - {fileID: 11400000, guid: a9951424d9956a241bc2ebbc9e15ebb5, type: 2}
   - {fileID: 11400000, guid: e7d166e9dd6b31441bcb044c577fe4dd, type: 2}
   - {fileID: 11400000, guid: 94758822d26abeb4eaf4b85dfd960720, type: 2}
   - {fileID: 11400000, guid: 9c09f34c8e62cff449901d51a8c8d301, type: 2}
@@ -45,9 +43,5 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 1f370d3efda39c944af5597aa43541b1, type: 2}
   - {fileID: 11400000, guid: 8740b58b78f8fdf46b3c08ec0603ada1, type: 2}
   - {fileID: 11400000, guid: e587a36f43eff694bbf1c201fc3498c5, type: 2}
-  - {fileID: 11400000, guid: 9f81944311ed51b439dcd449efc2e5fd, type: 2}
-  - {fileID: 11400000, guid: 2069bf6504a12de4ab3c8e86cca4cef6, type: 2}
   - {fileID: 11400000, guid: 292c450663b84384f968d6d256496423, type: 2}
-  - {fileID: 11400000, guid: a01aceef08e36ba478d1e585dd4a12f7, type: 2}
   - {fileID: 11400000, guid: 02fa36878b40eea4a9291d54966cc15e, type: 2}
-  - {fileID: 11400000, guid: 4c34700e5c731f14184361f670a61084, type: 2}
