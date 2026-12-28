@@ -84,8 +84,17 @@ namespace BattleBase.DI
             RegisterActorConnectorRegistry();
             RegisterStateMachineInitializer();
             RegisterActorUpgraderRegistry();
-            RegisterAvailabilityActors();
             RegisterAI();
+
+            RegisterAvailabilityActors(builder);
+        }
+
+        protected virtual void RegisterAvailabilityActors(IContainerBuilder builder)
+        {
+            builder.Register<IAvailabilityActors, PlayerAvailabilityActors>(Lifetime.Scoped);
+            builder.Register<IAvailabilityActors, EnemyAvailabilityActors>(Lifetime.Scoped);
+            builder.Register<IEnemyAvailableActorProvider, EnemyAvailableActorProvider>(Lifetime.Scoped);
+            builder.Register<IAvailabilityActorsRegistry, AvailabilityActorsRegistry>(Lifetime.Scoped);
         }
 
         private void RegisterComponentFactoryRegistry()
@@ -153,14 +162,6 @@ namespace BattleBase.DI
             _builder.Register<IActorComponentUpgrader, PlayerSpeedUpgrader>(Lifetime.Scoped);
             _builder.Register<IActorComponentUpgrader, EnemySpeedUpgrader>(Lifetime.Scoped);
             _builder.Register<IActorUpgrader, ActorUpgraderRegistry>(Lifetime.Scoped);
-        }
-
-        private void RegisterAvailabilityActors()
-        {
-            _builder.Register<IAvailabilityActors, PlayerAvailabilityActors>(Lifetime.Scoped);
-            _builder.Register<IAvailabilityActors, EnemyAvailabilityActors>(Lifetime.Scoped);
-            _builder.Register<IEnemyAvailableActorProvider, EnemyAvailableActorProvider>(Lifetime.Scoped);
-            _builder.Register<IAvailabilityActorsRegistry, AvailabilityActorsRegistry>(Lifetime.Scoped);
         }
 
         private void RegisterAI()

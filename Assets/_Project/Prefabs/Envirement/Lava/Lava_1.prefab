@@ -17,7 +17,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &7330081549973250539
 Transform:
@@ -391,6 +391,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Stone_Lava_08
       objectReference: {fileID: 0}
+    - target: {fileID: 5377956863825075531, guid: ad5d1bbcf1ec42a44a9b6d49533394b3,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -479,6 +484,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Hill_No_Lava_18
+      objectReference: {fileID: 0}
+    - target: {fileID: 9005385772838771211, guid: 2b28d79629109ae4ea2bcee66e8f2ac7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -569,6 +579,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Limb_Burned_03 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 6897187285831761764, guid: 280a1c73af8920e4fac65ecf08263a55,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -657,6 +672,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Hill_Lava_05
+      objectReference: {fileID: 0}
+    - target: {fileID: 3248437692322849252, guid: efbd8f45b308ec947a7a88445ae687e7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -830,6 +850,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Hill_No_Lava_17 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 8177355828109314373, guid: a634145d88955714691f8b9e103537e1,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 8804569570785186815, guid: a634145d88955714691f8b9e103537e1,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -923,6 +948,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Tree_Burned_08 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8210670798753148443, guid: 7aaf2574c34988740a5277bf03727b0d,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 8843373372934648993, guid: 7aaf2574c34988740a5277bf03727b0d,
         type: 3}
@@ -1083,6 +1113,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Hill_No_Lava_05 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 601579914841999622, guid: 4f94e3fc73df3784586b8700c40e07ed,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1106,6 +1141,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Tree_Trunk_Burned_01 (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4021234610156845789, guid: 9439ccd0459aed446a8a60b19505e3e7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 4361062504942002279, guid: 9439ccd0459aed446a8a60b19505e3e7,
         type: 3}
@@ -1191,6 +1231,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 9095324728915280354}
     m_Modifications:
+    - target: {fileID: 1369917180280829548, guid: 0db6b1b75a79ac343a82058e1143a122,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 6058448375752173850, guid: 0db6b1b75a79ac343a82058e1143a122,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -1265,6 +1310,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Lava_Ground_13
+      objectReference: {fileID: 0}
+    - target: {fileID: 6870309531271852960, guid: 0db6b1b75a79ac343a82058e1143a122,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1355,6 +1405,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Limb_Burned_03
       objectReference: {fileID: 0}
+    - target: {fileID: 6897187285831761764, guid: 280a1c73af8920e4fac65ecf08263a55,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1444,6 +1499,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Tree_Burned_15
       objectReference: {fileID: 0}
+    - target: {fileID: 7553201133849048633, guid: faa3a78c5cd67da4d88a0d2e55769d91,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1467,6 +1527,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Hill_No_Lava_17 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8177355828109314373, guid: a634145d88955714691f8b9e103537e1,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 8804569570785186815, guid: a634145d88955714691f8b9e103537e1,
         type: 3}
@@ -1561,6 +1626,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Tree_Burned_07 (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1172812941380013952, guid: c25ccd15d1bbf5741840b2182e7bb4e4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 1949350023210702138, guid: c25ccd15d1bbf5741840b2182e7bb4e4,
         type: 3}
@@ -1721,6 +1791,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Hill_No_Lava_23 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 5658611248322932552, guid: 638b84c915707c64089047932a30199d,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1744,6 +1819,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Hill_Lava_24
+      objectReference: {fileID: 0}
+    - target: {fileID: 547376932037362050, guid: 805be75e5736ff244b170bad424eb327,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 924219546756504376, guid: 805be75e5736ff244b170bad424eb327,
         type: 3}
@@ -1899,6 +1979,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Hill_No_Lava_20
       objectReference: {fileID: 0}
+    - target: {fileID: 5659335090342987326, guid: 65e8fc1150ffefc42841ba7d80289889,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1987,6 +2072,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Tree_Burned_15 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7553201133849048633, guid: faa3a78c5cd67da4d88a0d2e55769d91,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2077,6 +2167,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Limb_Burned_03 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 6897187285831761764, guid: 280a1c73af8920e4fac65ecf08263a55,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2166,6 +2261,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Tree_Burned_06
       objectReference: {fileID: 0}
+    - target: {fileID: 6911045017667383096, guid: 726404d7d002a5a48a946cdc1cd773f2,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2185,6 +2285,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 9095324728915280354}
     m_Modifications:
+    - target: {fileID: 1369917180280829548, guid: 0db6b1b75a79ac343a82058e1143a122,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 6058448375752173850, guid: 0db6b1b75a79ac343a82058e1143a122,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -2259,6 +2364,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Lava_Ground_13 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6870309531271852960, guid: 0db6b1b75a79ac343a82058e1143a122,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2349,6 +2459,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Stone_Lava_06
       objectReference: {fileID: 0}
+    - target: {fileID: 2946020079503858378, guid: 52a7776c9ac4e9e40b83482c44bb5723,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2438,6 +2553,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Lava_Ground_25
       objectReference: {fileID: 0}
+    - target: {fileID: 1785780972995279221, guid: af07af79cc556bd49b676da574406ec2,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2461,6 +2581,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Tree_Burned_07
+      objectReference: {fileID: 0}
+    - target: {fileID: 1172812941380013952, guid: c25ccd15d1bbf5741840b2182e7bb4e4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 1949350023210702138, guid: c25ccd15d1bbf5741840b2182e7bb4e4,
         type: 3}
@@ -2616,6 +2741,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Hill_No_Lava_11 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 6562501274519015902, guid: f70347a114f225547a65860d79be8835,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2705,6 +2835,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Lava_Ground_25 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 1785780972995279221, guid: af07af79cc556bd49b676da574406ec2,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2728,6 +2863,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Tree_Burned_03 (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7127571719310461501, guid: 6b0d7ec6448300a4bb6becfd5237a096,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 7611620050078699655, guid: 6b0d7ec6448300a4bb6becfd5237a096,
         type: 3}
@@ -2817,6 +2957,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Hill_No_Lava_24
+      objectReference: {fileID: 0}
+    - target: {fileID: 4860419156896346099, guid: 4aa18c7d0fa5d9b47b921756fca73f1d,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 5204047719466743113, guid: 4aa18c7d0fa5d9b47b921756fca73f1d,
         type: 3}
@@ -2977,6 +3122,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Tree_Burned_01
       objectReference: {fileID: 0}
+    - target: {fileID: 8738498083699177672, guid: d8ccb09ba3dde8240886aed465ef570e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3000,6 +3150,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Tree_Burned_10 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1713927677535756919, guid: 693bb3009bb04f947bf6167d4fe90174,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 2054424869907134669, guid: 693bb3009bb04f947bf6167d4fe90174,
         type: 3}
@@ -3155,6 +3310,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Tree_Burned_01 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 8738498083699177672, guid: d8ccb09ba3dde8240886aed465ef570e,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3244,6 +3404,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Tree_Trunk_Burned_02 (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 5396663616962523151, guid: 8cdcbb6396a0ea64880a2e77e836c992,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3267,6 +3432,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Tree_Burned_08
+      objectReference: {fileID: 0}
+    - target: {fileID: 8210670798753148443, guid: 7aaf2574c34988740a5277bf03727b0d,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 8843373372934648993, guid: 7aaf2574c34988740a5277bf03727b0d,
         type: 3}
@@ -3422,6 +3592,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Hill_No_Lava_11 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 6562501274519015902, guid: f70347a114f225547a65860d79be8835,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3515,6 +3690,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Hill_No_Lava_05
+      objectReference: {fileID: 0}
+    - target: {fileID: 601579914841999622, guid: 4f94e3fc73df3784586b8700c40e07ed,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3610,6 +3790,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Hill_No_Lava_23 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 5658611248322932552, guid: 638b84c915707c64089047932a30199d,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3699,6 +3884,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Tree_Burned_06 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 6911045017667383096, guid: 726404d7d002a5a48a946cdc1cd773f2,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3722,6 +3912,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Lava_Ground_08 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5931322274329875807, guid: df6c3a382ad36f3428cacecb32d43d23,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 6420895578015338469, guid: df6c3a382ad36f3428cacecb32d43d23,
         type: 3}
@@ -3811,6 +4006,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Lava_Ground_09
+      objectReference: {fileID: 0}
+    - target: {fileID: 7492880986529384727, guid: 5ee5f5237a640af40b08537b1900145f,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 7833975415850701741, guid: 5ee5f5237a640af40b08537b1900145f,
         type: 3}
@@ -3966,6 +4166,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Tree_Trunk_Burned_02 (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 5396663616962523151, guid: 8cdcbb6396a0ea64880a2e77e836c992,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3989,6 +4194,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Tree_Burned_10 (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1713927677535756919, guid: 693bb3009bb04f947bf6167d4fe90174,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 2054424869907134669, guid: 693bb3009bb04f947bf6167d4fe90174,
         type: 3}
@@ -4079,6 +4289,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Tree_Burned_10 (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 1713927677535756919, guid: 693bb3009bb04f947bf6167d4fe90174,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2054424869907134669, guid: 693bb3009bb04f947bf6167d4fe90174,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -4167,6 +4382,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Tree_Trunk_Burned_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 4021234610156845789, guid: 9439ccd0459aed446a8a60b19505e3e7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 4361062504942002279, guid: 9439ccd0459aed446a8a60b19505e3e7,
         type: 3}
@@ -4257,6 +4477,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Tree_Burned_10 (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 1713927677535756919, guid: 693bb3009bb04f947bf6167d4fe90174,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2054424869907134669, guid: 693bb3009bb04f947bf6167d4fe90174,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -4345,6 +4570,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Tree_Burned_07 (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1172812941380013952, guid: c25ccd15d1bbf5741840b2182e7bb4e4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 1949350023210702138, guid: c25ccd15d1bbf5741840b2182e7bb4e4,
         type: 3}
@@ -4435,6 +4665,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Volcano_Lava_01
       objectReference: {fileID: 0}
+    - target: {fileID: 1585850456639484191, guid: 037fc0f8d33f6154c81ba78068baa652,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2110431455104691109, guid: 037fc0f8d33f6154c81ba78068baa652,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -4523,6 +4758,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Tree_Trunk_Burned_03
+      objectReference: {fileID: 0}
+    - target: {fileID: 271651792013265271, guid: f4dcf9c1be1f1ff4bbb2dcb2dc2f0bc8,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 616651686420468685, guid: f4dcf9c1be1f1ff4bbb2dcb2dc2f0bc8,
         type: 3}
@@ -4683,6 +4923,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Hill_No_Lava_19
       objectReference: {fileID: 0}
+    - target: {fileID: 4586579581104254440, guid: 5b7a6cae0f65f714396f4ad0d5a82731,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4706,6 +4951,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Lava_Ground_08
+      objectReference: {fileID: 0}
+    - target: {fileID: 5931322274329875807, guid: df6c3a382ad36f3428cacecb32d43d23,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 6420895578015338469, guid: df6c3a382ad36f3428cacecb32d43d23,
         type: 3}
@@ -4861,6 +5111,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Hill_No_Lava_11
       objectReference: {fileID: 0}
+    - target: {fileID: 6562501274519015902, guid: f70347a114f225547a65860d79be8835,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4950,6 +5205,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Tree_Burned_15 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 7553201133849048633, guid: faa3a78c5cd67da4d88a0d2e55769d91,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4973,6 +5233,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Tree_Burned_03 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7127571719310461501, guid: 6b0d7ec6448300a4bb6becfd5237a096,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 7611620050078699655, guid: 6b0d7ec6448300a4bb6becfd5237a096,
         type: 3}
@@ -5062,6 +5327,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Tree_Burned_04
+      objectReference: {fileID: 0}
+    - target: {fileID: 6151179511523155847, guid: cf033f6e0dcf1784f8dd8e27c0b84e10,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 6779801454502724925, guid: cf033f6e0dcf1784f8dd8e27c0b84e10,
         type: 3}
@@ -5217,6 +5487,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Tree_Burned_14
       objectReference: {fileID: 0}
+    - target: {fileID: 9072634859089544045, guid: 9e078126fdcdbf34c987b64fa9e6fbfc,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5305,6 +5580,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Hill_No_Lava_03
+      objectReference: {fileID: 0}
+    - target: {fileID: 906088427306168155, guid: 66a6bce322997f84bbe3bc4cb3038a0b,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -5395,6 +5675,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Tree_Burned_13
       objectReference: {fileID: 0}
+    - target: {fileID: 4469027339333209625, guid: 18e15c0b1a4987b40aa5dc41dcfebd7d,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5418,6 +5703,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Volcano_Lava_09
+      objectReference: {fileID: 0}
+    - target: {fileID: 124439625040103579, guid: cba3e87cb94f39e4aaf46674affe7a45,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 788632967345852961, guid: cba3e87cb94f39e4aaf46674affe7a45,
         type: 3}
@@ -5573,6 +5863,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Lava_Ground_25 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 1785780972995279221, guid: af07af79cc556bd49b676da574406ec2,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5596,6 +5891,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Tree_Burned_02
+      objectReference: {fileID: 0}
+    - target: {fileID: 127800500000007269, guid: fbe5581471b2f8245b39420fb6915a71,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 760502833445240543, guid: fbe5581471b2f8245b39420fb6915a71,
         type: 3}
@@ -5685,6 +5985,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Limb_Burned_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 1165230874677695405, guid: 81dfadf0c5e915044a36a26122a89060,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 1972695255543908631, guid: 81dfadf0c5e915044a36a26122a89060,
         type: 3}
@@ -5840,6 +6145,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Tree_Burned_13 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 4469027339333209625, guid: 18e15c0b1a4987b40aa5dc41dcfebd7d,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5863,6 +6173,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Tree_Burned_10
+      objectReference: {fileID: 0}
+    - target: {fileID: 1713927677535756919, guid: 693bb3009bb04f947bf6167d4fe90174,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 2054424869907134669, guid: 693bb3009bb04f947bf6167d4fe90174,
         type: 3}
@@ -6018,6 +6333,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Tree_Trunk_Burned_02 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 5396663616962523151, guid: 8cdcbb6396a0ea64880a2e77e836c992,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6107,6 +6427,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Hill_No_Lava_23
       objectReference: {fileID: 0}
+    - target: {fileID: 5658611248322932552, guid: 638b84c915707c64089047932a30199d,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6130,6 +6455,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Tree_Burned_03
+      objectReference: {fileID: 0}
+    - target: {fileID: 7127571719310461501, guid: 6b0d7ec6448300a4bb6becfd5237a096,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 7611620050078699655, guid: 6b0d7ec6448300a4bb6becfd5237a096,
         type: 3}
@@ -6285,6 +6615,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Tree_Trunk_Burned_02 (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 5396663616962523151, guid: 8cdcbb6396a0ea64880a2e77e836c992,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6308,6 +6643,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Lava_Ground_23
+      objectReference: {fileID: 0}
+    - target: {fileID: 7193882743746787920, guid: 1aca10733be8f5f46aca2dbfc47bac77,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 7538496434424160490, guid: 1aca10733be8f5f46aca2dbfc47bac77,
         type: 3}
@@ -6397,6 +6737,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Hill_No_Lava_25
+      objectReference: {fileID: 0}
+    - target: {fileID: 1522308063688169157, guid: e0a726e4b50af5f47a1075f5ebce0c93,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 2191990447736933503, guid: e0a726e4b50af5f47a1075f5ebce0c93,
         type: 3}
@@ -6557,6 +6902,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Volcano_Dead_07
       objectReference: {fileID: 0}
+    - target: {fileID: 3429421340683418625, guid: 3457695508a3bcf4b8f2f8de6c112665,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6646,6 +6996,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Hill_No_Lava_15
       objectReference: {fileID: 0}
+    - target: {fileID: 9111595675958889194, guid: d5c6e5698f8f5f9418bd033b244455aa,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6669,6 +7024,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Tree_Burned_05
+      objectReference: {fileID: 0}
+    - target: {fileID: 2406845850601176562, guid: cf4aadba2a955a24881a3663dfff9bb7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 3039090958684972872, guid: cf4aadba2a955a24881a3663dfff9bb7,
         type: 3}
@@ -6758,6 +7118,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Limb_Burned_01 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1165230874677695405, guid: 81dfadf0c5e915044a36a26122a89060,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 1972695255543908631, guid: 81dfadf0c5e915044a36a26122a89060,
         type: 3}
@@ -6913,6 +7278,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Tree_Trunk_Burned_02
       objectReference: {fileID: 0}
+    - target: {fileID: 5396663616962523151, guid: 8cdcbb6396a0ea64880a2e77e836c992,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6936,6 +7306,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Tree_Burned_10 (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1713927677535756919, guid: 693bb3009bb04f947bf6167d4fe90174,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 2054424869907134669, guid: 693bb3009bb04f947bf6167d4fe90174,
         type: 3}
@@ -7091,6 +7466,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Hill_No_Lava_03 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 906088427306168155, guid: 66a6bce322997f84bbe3bc4cb3038a0b,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7180,6 +7560,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Tree_Trunk_Burned_02 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 5396663616962523151, guid: 8cdcbb6396a0ea64880a2e77e836c992,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7203,6 +7588,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Tree_Burned_10 (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1713927677535756919, guid: 693bb3009bb04f947bf6167d4fe90174,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 2054424869907134669, guid: 693bb3009bb04f947bf6167d4fe90174,
         type: 3}
@@ -7293,6 +7683,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Tree_Burned_07 (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 1172812941380013952, guid: c25ccd15d1bbf5741840b2182e7bb4e4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 1949350023210702138, guid: c25ccd15d1bbf5741840b2182e7bb4e4,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -7381,6 +7776,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Tree_Burned_07 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1172812941380013952, guid: c25ccd15d1bbf5741840b2182e7bb4e4,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 1949350023210702138, guid: c25ccd15d1bbf5741840b2182e7bb4e4,
         type: 3}
@@ -7471,6 +7871,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Tree_Burned_05 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 2406845850601176562, guid: cf4aadba2a955a24881a3663dfff9bb7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 3039090958684972872, guid: cf4aadba2a955a24881a3663dfff9bb7,
         type: 3}
       propertyPath: m_LocalScale.x
@@ -7559,6 +7964,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Hill_No_Lava_17
+      objectReference: {fileID: 0}
+    - target: {fileID: 8177355828109314373, guid: a634145d88955714691f8b9e103537e1,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 8804569570785186815, guid: a634145d88955714691f8b9e103537e1,
         type: 3}
@@ -7714,6 +8124,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: PP_Lava_Column_05
       objectReference: {fileID: 0}
+    - target: {fileID: 2076936385003618819, guid: f304c3d7e76e09f40a02adc66bac7159,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7737,6 +8152,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: PP_Tree_Trunk_Burned_01 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4021234610156845789, guid: 9439ccd0459aed446a8a60b19505e3e7,
+        type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 4361062504942002279, guid: 9439ccd0459aed446a8a60b19505e3e7,
         type: 3}
