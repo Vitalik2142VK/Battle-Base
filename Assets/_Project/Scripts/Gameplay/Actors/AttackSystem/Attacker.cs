@@ -15,6 +15,7 @@ namespace BattleBase.Gameplay.Actors.AttackSystem
         private bool _isAiming;
         private bool _isAttacking;
         private bool _isEnabled;
+        private bool _hadTarget;
 
         public event Action TargetSelected;
         public event Action TargetLosted;
@@ -30,6 +31,7 @@ namespace BattleBase.Gameplay.Actors.AttackSystem
 
             _isAiming = false;
             _isAttacking = false;
+            _hadTarget = false;
         }
 
         public Type KeyType => typeof(IAttacker);
@@ -58,6 +60,7 @@ namespace BattleBase.Gameplay.Actors.AttackSystem
             _weapon.Enable();
             _targetController.LoseTarget();
             _isAttacking = false;
+            _hadTarget = false;
             _isEnabled = true;
         }
 
@@ -81,6 +84,8 @@ namespace BattleBase.Gameplay.Actors.AttackSystem
 
             if (_targetController.TrySelectTarget(targets))
             {
+                _hadTarget = true;
+
                 TargetSelected?.Invoke();
 
                 if (_isAttacking == false)
@@ -115,7 +120,13 @@ namespace BattleBase.Gameplay.Actors.AttackSystem
             if (_targetController.HasTarget == false)
             {
                 TargetLosted?.Invoke();
-                SearchingTarget?.Invoke();
+
+                if (_hadTarget)
+                {
+                    _hadTarget = false;
+
+                    SearchingTarget?.Invoke();
+                }
             }
 
             if (_targetController.HasTarget == false && _isAttacking)
