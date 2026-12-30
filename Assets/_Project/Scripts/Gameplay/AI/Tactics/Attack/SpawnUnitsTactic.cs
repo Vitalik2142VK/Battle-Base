@@ -39,7 +39,7 @@ namespace BattleBase.Gameplay.AI.Tactics.Attack
 
             _unitsFactories = new List<IRegisteredBuildingSite>();
             _unitFactoriesIds = new List<string>(_setting.UnitFactoriesIds);
-            _forbiddenUnitsIds = new List<string>(_setting.ForbiddenUnitsIds);
+            _forbiddenUnitsIds = new List<string>(_setting.AllowedUnitsIds);
             _findedSpawnUnits = new IProductionOption[maxFindedSpawnUnits];
             _score = _setting.MaxScore;
             _canAction = false;

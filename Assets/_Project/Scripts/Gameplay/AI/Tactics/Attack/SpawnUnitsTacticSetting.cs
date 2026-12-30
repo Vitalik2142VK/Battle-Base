@@ -4,6 +4,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
+using UnityEngine.Serialization;
 
 namespace BattleBase.Gameplay.AI.Tactics.Attack
 {
@@ -14,16 +15,17 @@ namespace BattleBase.Gameplay.AI.Tactics.Attack
         [Space]
         [Header("Unique")]
         [SerializeField] private ActorConfig[] _unitFactoriesConfigs;
-        [SerializeField] private ActorConfig[] _forbiddenUnitsConfigs;
+        [FormerlySerializedAs("_forbiddenUnitsConfigs")]
+        [SerializeField] private ActorConfig[] _allowedUnitsConfigs;
         [SerializeField][Range(3, 10)] private int _maxNumSpawn = 7;
         [SerializeField][Range(1, 5)] private int _minNumSpawn = 2;
 
         private string[] _unitFactoriesIds;
-        private string[] _forbiddenUnitsIds;
+        private string[] _allowedUnitsIds;
 
         public IEnumerable<string> UnitFactoriesIds => GetUnitFactoriesIds();
 
-        public IEnumerable<string> ForbiddenUnitsIds => GetForbiddenActorsIds();
+        public IEnumerable<string> AllowedUnitsIds => GetAllowedUnitsIds();
 
         public TacticCategory Category => TacticCategory.Attack;
 
@@ -37,16 +39,16 @@ namespace BattleBase.Gameplay.AI.Tactics.Attack
                 _minNumSpawn = _maxNumSpawn - 1;
         }
 
-        private string[] GetForbiddenActorsIds()
+        private string[] GetAllowedUnitsIds()
         {
-            if (_forbiddenUnitsIds != null && _forbiddenUnitsIds.Length > 0)
-                return _forbiddenUnitsIds;
+            if (_allowedUnitsIds != null && _allowedUnitsIds.Length > 0)
+                return _allowedUnitsIds;
 
-            _forbiddenUnitsIds = _forbiddenUnitsConfigs
+            _allowedUnitsIds = _allowedUnitsConfigs
                 .Select(c => c.Data.Id)
                 .ToArray();
 
-            return _forbiddenUnitsIds;
+            return _allowedUnitsIds;
         }
 
         private string[] GetUnitFactoriesIds()

@@ -6,7 +6,7 @@ namespace BattleBase.Gameplay.AI.Tactics.Attack
     {
         public IEnumerable<string> UnitFactoriesIds { get; }
 
-        public IEnumerable<string> ForbiddenUnitsIds { get; }
+        public IEnumerable<string> AllowedUnitsIds { get; }
 
         public int MaxNumSpawn { get; }
 
