@@ -8,6 +8,7 @@ namespace BattleBase.Gameplay.TutorialSpace
     {
         [SerializeField] private TutorialHoleTargetStep _tutorialHoleTargetStep;
         [SerializeField] private ProductionPanel _productionPanel;
+        [SerializeField][Min(0)] private int _indexProductionItem = 0;
 
         protected override void OnActivated() =>
             _productionPanel.Changed += OnChanged;
@@ -17,7 +18,7 @@ namespace BattleBase.Gameplay.TutorialSpace
 
         private void OnChanged()
         {
-            if (_productionPanel.TryGetItem(0, out IProductionItem item))
+            if (_productionPanel.TryGetItem(_indexProductionItem, out IProductionItem item))
             {
                 if (item is ActorSpawnProductionItem actorItem)
                 {

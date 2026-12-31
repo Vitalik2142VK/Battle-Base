@@ -8,6 +8,7 @@ namespace BattleBase.Gameplay.TutorialSpace
     {
         [SerializeField] private TutorialHole _tutorialHole;
         [SerializeField] private ProductionPanel _productionPanel;
+        [SerializeField][Min(0)] private int _indexProductionItem = 0;
 
         private ActorSpawnProductionItem _actorItem;
 
@@ -15,10 +16,10 @@ namespace BattleBase.Gameplay.TutorialSpace
         {
             _tutorialHole.HoleClicked += OnChanged;
 
-            if (_productionPanel.TryGetItem(0, out IProductionItem item))
+            if (_productionPanel.TryGetItem(_indexProductionItem, out IProductionItem item))
             {
                 if (item is ActorSpawnProductionItem actorItem)
-                    _actorItem = actorItem;
+                _actorItem = actorItem;
             }
         }
 
@@ -27,7 +28,7 @@ namespace BattleBase.Gameplay.TutorialSpace
 
         private void OnChanged()
         {
-            if (_productionPanel.TryGetItem(0, out IProductionItem item))
+            if (_productionPanel.TryGetItem(_indexProductionItem, out IProductionItem _))
             {
                 if (_actorItem != null)
                 {
